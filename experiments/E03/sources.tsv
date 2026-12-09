@@ -1,0 +1,7 @@
+key	public_url	bytes	sha256	verified_utc
+extended	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE293nnn/GSE293342/suppl/GSE293342_Sertoli_Granulosa_chicago_5kb_extended_baits_score5.txt.gz	1694752	ae0ac65470ab626e69a157bfae9b4bd4664ea54a7e6111c012e3c0ece4c08f86	2026-12-09T19:26:48+00:00
+original	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE293nnn/GSE293342/suppl/GSE293342_Sertoli_Granulosa_chicago_5kb_original_baits_score5.txt.gz	1048507	7324179f60e0e469b5a8f7b1bf041f57695660c6cbe9c2911422295b882e3795	2026-12-09T19:26:48+00:00
+atac	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE277nnn/GSE277646/suppl/GSE277646_E15.5_XY_Sox9-IRES-GFP_consensus_peaks_2rep.bed.gz	570800	20f971d6c90b7dfb191de3f26a11db603aa27bff1fc80f578b5737c02f4774ac	2026-12-09T19:26:48+00:00
+gencode	https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_mouse/release_M25/gencode.vM25.annotation.gtf.gz	28542432	e6c9704cb5832b8a1c71431ecac9ea30057377c72cdc9a12dc5d0405ab066d5a	2026-12-09T19:26:48+00:00
+contact_metadata	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE293nnn/GSE293342/soft/GSE293342_family.soft.gz	4481	ada5b7fa0e93bca5b2ce929fbbcf322ceeb439d4923186ed413783dacb2ab0d6	2026-12-09T19:26:48+00:00
+atac_metadata	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE277nnn/GSE277646/soft/GSE277646_family.soft.gz	3840	e6f765671bc746e4c30a1c493d454d92c65a6dec075368b9e4911ac8bf4f5f20	2026-12-09T19:26:48+00:00

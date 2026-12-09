@@ -1,0 +1,5 @@
+mode	query_role	span_start0	span_end0	unique_overlapping_anchors	nearest_gap_bp	nearest_start_raw	nearest_end_raw	nearest_id	nearest_label
+extended	other_end	85701936	86195947	0	3693302	89889249	89895242	457199	.
+extended	bait	85701936	86195947	0	3735913	89931860	89937247	457207	4930415L06Rik-201
+original	other_end	85701936	86195947	1	0	86049937	86055817	502311	.
+original	bait	85701936	86195947	1	0	86043660	86044469	502309	Samt3-201
