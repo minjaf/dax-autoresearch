@@ -7,7 +7,9 @@ from scipy import sparse
 from classifier import OUTCOME_GENES, templates, cosine_scores
 from summarize import summarize
 
-ref,data,design,out=map(Path,sys.argv[1:])
+ref,data,design,out=map(Path,sys.argv[1:5])
+exclude_globin=sys.argv[5:]==["--exclude-globin"]
+if sys.argv[5:] and not exclude_globin:raise ValueError("Unexpected mode")
 out.mkdir(parents=True,exist_ok=True)
 def put(frame,name):frame.to_csv(out/(name+".tsv"),sep="\t",index=False,float_format="%.6g")
 def sha(path):
@@ -24,6 +26,7 @@ ri=np.array([i for i,g in enumerate(rg) if freq[g]==1 and g in lookup],int)
 genes=np.array(rg)[ri];qi=np.array([lookup[g] for g in genes],int)
 elig=np.array([g.casefold() not in OUTCOME_GENES and not g.lower().startswith(("mt-","rps","rpl","gm"))
                and not g.endswith("Rik") and g not in ("Xist","Tsix","Ddx3y","Eif2s3y","Kdm5d","Uty") for g in genes])
+if exclude_globin:elig &= np.array([not g.lower().startswith(("hba-","hbb-")) for g in genes])
 assert len(genes)>1000
 triples=np.memmap(ref/"selected.bin",dtype="<u4",mode="r").reshape(-1,3)
 x=sparse.coo_matrix((triples[:,2].astype("f4"),(triples[:,1],triples[:,0])),shape=(len(R),len(rg))).tocsr()
@@ -77,10 +80,11 @@ assert Q.shape[1]==len(qg)
 calls,top,margin,detected=predict(Q,qi[feat],names,centroids)
 pd.DataFrame({"row_index":np.arange(len(calls)),"lineage":calls,"score":top,
               "margin":margin,"detected_markers":detected}).to_csv(
-                  data/"E01-cell-calls.tsv.gz",sep="\t",index=False,float_format="%.6g")
+                  data/("E01-no-globin-cell-calls.tsv.gz" if exclude_globin else "E01-cell-calls.tsv.gz"),sep="\t",index=False,float_format="%.6g")
 # Open the per-animal design and old labels only now, after final predictions.
 weights=summarize(data,design,put,calls,top,margin,detected,names,Q,qg)
 metadata={"reference":"GSE184708","reference_sampled_cells":len(R),"reference_gene_rows":len(rg),"query_genes":len(qg),"eligible_shared_genes":int(elig.sum()),"shared_unambiguous_genes":len(genes),"selected_features":len(feat),"reference_captures":len(set(captures)),"query_cells":len(calls),"source_url":"https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE184708","min_detected":5,"min_margin":.03,"min_correlation":.15,"common_depth_bin_weights":weights,"outcome_exclusion":sorted(OUTCOME_GENES),"query_scale":"log1p(CP10000), fractional levels in raw/X","source_sha256":{p.name:sha(p) for p in sorted(ref.glob("GSE*.gz"))}}
+metadata["globin_hemoglobin_features_excluded"]=exclude_globin
 (out/"method.json").write_text(json.dumps(metadata,indent=2,sort_keys=True)+"\n")
 put(pd.read_csv(ref/"reference_sampling.tsv",sep="\t"),"reference_sampling")
 print(json.dumps(metadata))
