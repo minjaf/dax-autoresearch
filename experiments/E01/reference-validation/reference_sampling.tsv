@@ -1,0 +1,79 @@
+capture	stage	lineage	available	selected
+170316_T_XY_E16	E16.5	Blood	175	125
+170316_T_XY_E16	E16.5	Endothelium	36	36
+170316_T_XY_E16	E16.5	Fetal Leydig	159	125
+170316_T_XY_E16	E16.5	Germ Cells	207	125
+170316_T_XY_E16	E16.5	Immune	22	22
+170316_T_XY_E16	E16.5	Interstitial progenitor	2359	125
+170316_T_XY_E16	E16.5	Perivascular	31	31
+170316_T_XY_E16	E16.5	Sertoli	922	125
+170316_T_XY_E16	E16.5	Supporting-like	18	18
+170316_T_XY_E16	E16.5	Surface/coelomic epithelium	93	93
+170712_T_XY_E16	E16.5	Blood	259	125
+170712_T_XY_E16	E16.5	Endothelium	41	41
+170712_T_XY_E16	E16.5	Fetal Leydig	349	125
+170712_T_XY_E16	E16.5	Germ Cells	424	125
+170712_T_XY_E16	E16.5	Granulosa	2	0
+170712_T_XY_E16	E16.5	Immune	32	32
+170712_T_XY_E16	E16.5	Interstitial progenitor	3760	125
+170712_T_XY_E16	E16.5	Invading Meson.	7	0
+170712_T_XY_E16	E16.5	Perivascular	80	80
+170712_T_XY_E16	E16.5	Sertoli	1416	125
+170712_T_XY_E16	E16.5	Supporting-like	20	20
+170712_T_XY_E16	E16.5	Surface/coelomic epithelium	173	125
+170724_T_XY_E12	E12.5	Adrenosymp.	11	0
+170724_T_XY_E12	E12.5	Blood	51	51
+170724_T_XY_E12	E12.5	Endothelium	69	69
+170724_T_XY_E12	E12.5	Germ Cells	337	125
+170724_T_XY_E12	E12.5	Granulosa	2	0
+170724_T_XY_E12	E12.5	Immune	8	0
+170724_T_XY_E12	E12.5	Interstitial progenitor	1471	125
+170724_T_XY_E12	E12.5	Invading Meson.	126	125
+170724_T_XY_E12	E12.5	Meson. Tubules	16	0
+170724_T_XY_E12	E12.5	Mesonephric Mesenchyme	10	0
+170724_T_XY_E12	E12.5	Perivascular	7	0
+170724_T_XY_E12	E12.5	Sertoli	527	125
+170724_T_XY_E12	E12.5	Supporting-like	52	52
+170724_T_XY_E12	E12.5	Surface/coelomic epithelium	338	125
+170726_T_XY_E13	E13.5	Blood	284	125
+170726_T_XY_E13	E13.5	Endothelium	179	125
+170726_T_XY_E13	E13.5	Fetal Leydig	410	125
+170726_T_XY_E13	E13.5	Germ Cells	2282	125
+170726_T_XY_E13	E13.5	Granulosa	3	0
+170726_T_XY_E13	E13.5	Immune	23	23
+170726_T_XY_E13	E13.5	Interstitial progenitor	3400	125
+170726_T_XY_E13	E13.5	Invading Meson.	269	125
+170726_T_XY_E13	E13.5	Meson. Tubules	4	0
+170726_T_XY_E13	E13.5	Mesonephric Mesenchyme	5	0
+170726_T_XY_E13	E13.5	Perivascular	118	118
+170726_T_XY_E13	E13.5	Sertoli	1244	125
+170726_T_XY_E13	E13.5	Supporting-like	28	28
+170726_T_XY_E13	E13.5	Surface/coelomic epithelium	525	125
+170802_T_XY_E13	E13.5	Adrenosymp.	2	0
+170802_T_XY_E13	E13.5	Blood	152	125
+170802_T_XY_E13	E13.5	Endothelium	124	124
+170802_T_XY_E13	E13.5	Fetal Leydig	185	125
+170802_T_XY_E13	E13.5	Germ Cells	1249	125
+170802_T_XY_E13	E13.5	Immune	15	15
+170802_T_XY_E13	E13.5	Interstitial progenitor	2206	125
+170802_T_XY_E13	E13.5	Invading Meson.	351	125
+170802_T_XY_E13	E13.5	Meson. Tubules	5	0
+170802_T_XY_E13	E13.5	Perivascular	44	44
+170802_T_XY_E13	E13.5	Sertoli	852	125
+170802_T_XY_E13	E13.5	Supporting-like	72	72
+170802_T_XY_E13	E13.5	Surface/coelomic epithelium	508	125
+170816_T_XY_E12	E12.5	Adrenosymp.	1	0
+170816_T_XY_E12	E12.5	Blood	248	125
+170816_T_XY_E12	E12.5	Endothelium	350	125
+170816_T_XY_E12	E12.5	Fetal Leydig	7	0
+170816_T_XY_E12	E12.5	Germ Cells	1420	125
+170816_T_XY_E12	E12.5	Granulosa	9	0
+170816_T_XY_E12	E12.5	Immune	27	27
+170816_T_XY_E12	E12.5	Interstitial progenitor	2688	125
+170816_T_XY_E12	E12.5	Invading Meson.	379	125
+170816_T_XY_E12	E12.5	Meson. Tubules	12	0
+170816_T_XY_E12	E12.5	Mesonephric Mesenchyme	83	0
+170816_T_XY_E12	E12.5	Pre-supp.	2	0
+170816_T_XY_E12	E12.5	Sertoli	1281	125
+170816_T_XY_E12	E12.5	Supporting-like	121	121
+170816_T_XY_E12	E12.5	Surface/coelomic epithelium	949	125

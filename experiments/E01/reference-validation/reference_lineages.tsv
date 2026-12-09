@@ -1,0 +1,23 @@
+unit	lineage	reference_cells	called_cells	correct	recall	precision	uncertain_fraction
+capture	Blood	676	719	676	1	0.940195	0
+capture	Endothelium	520	507	505	0.971154	0.996055	0.00769231
+capture	Fetal Leydig	500	489	478	0.956	0.977505	0.014
+capture	Germ Cells	750	716	709	0.945333	0.990223	0.00933333
+capture	Immune	119	102	101	0.848739	0.990196	0.0336134
+capture	Interstitial progenitor	750	565	530	0.706667	0.938053	0.182667
+capture	Invading Meson.	500	486	422	0.844	0.868313	0.094
+capture	Perivascular	273	237	219	0.802198	0.924051	0.131868
+capture	Sertoli	750	784	733	0.977333	0.934949	0.0106667
+capture	Supporting-like	311	277	265	0.85209	0.956679	0.0836013
+capture	Surface/coelomic epithelium	718	685	674	0.938719	0.983942	0.0334262
+stage	Blood	676	722	676	1	0.936288	0
+stage	Endothelium	520	509	507	0.975	0.996071	0.00769231
+stage	Fetal Leydig	500	482	470	0.94	0.975104	0.018
+stage	Germ Cells	750	697	691	0.921333	0.991392	0.0173333
+stage	Immune	119	102	101	0.848739	0.990196	0.0420168
+stage	Interstitial progenitor	750	361	332	0.442667	0.919668	0.362667
+stage	Invading Meson.	500	590	435	0.87	0.737288	0.074
+stage	Perivascular	273	211	194	0.710623	0.919431	0.153846
+stage	Sertoli	750	790	732	0.976	0.926582	0.012
+stage	Supporting-like	311	283	268	0.861736	0.946996	0.0675241
+stage	Surface/coelomic epithelium	718	667	653	0.909471	0.97901	0.0571031

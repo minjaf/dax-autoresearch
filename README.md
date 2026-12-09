@@ -2,7 +2,7 @@
 
 [Leading findings](FINDINGS.md) · [Project evidence](data/evidence.md) · [Single-cell inventory](data/inventory.md) · [Protocol](orchestration/protocol.md)
 
-**Round 2 has started.** In the four embryonic gonads, the large deletion tracked with loss of detectable *Gk* RNA. Mature Sertoli labels showed lower *Nr0b1* and higher *Sox9* in both deletion mice. An apparent rare rete-like population failed its marker-specificity check. [Round 1 results](rounds/01/results.md)
+**Round 2 has started.** In the four embryonic gonads, the large deletion tracked with loss of detectable *Gk* RNA. The original Sertoli labels showed lower *Nr0b1* and higher *Sox9* in both deletion mice. The external classifier called 95% of cells blood, so its lineage identities require further validation. An apparent rare rete-like population failed its marker-specificity check. [Round 1 results](rounds/01/results.md)
 
 | Round | Scientist proposals and orchestrator decisions |
 | --- | --- |

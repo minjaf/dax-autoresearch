@@ -1,0 +1,327 @@
+unit	held_out	author_lineage	assigned	cells
+capture	170316_T_XY_E16	Blood	Blood	125
+capture	170316_T_XY_E16	Endothelium	Endothelium	36
+capture	170316_T_XY_E16	Fetal Leydig	Blood	1
+capture	170316_T_XY_E16	Fetal Leydig	Fetal Leydig	122
+capture	170316_T_XY_E16	Fetal Leydig	uncertain	2
+capture	170316_T_XY_E16	Germ Cells	Blood	7
+capture	170316_T_XY_E16	Germ Cells	Germ Cells	110
+capture	170316_T_XY_E16	Germ Cells	Sertoli	4
+capture	170316_T_XY_E16	Germ Cells	uncertain	4
+capture	170316_T_XY_E16	Immune	Blood	3
+capture	170316_T_XY_E16	Immune	Immune	19
+capture	170316_T_XY_E16	Interstitial progenitor	Interstitial progenitor	100
+capture	170316_T_XY_E16	Interstitial progenitor	Invading Meson.	9
+capture	170316_T_XY_E16	Interstitial progenitor	Surface/coelomic epithelium	1
+capture	170316_T_XY_E16	Interstitial progenitor	uncertain	15
+capture	170316_T_XY_E16	Perivascular	Perivascular	29
+capture	170316_T_XY_E16	Perivascular	uncertain	2
+capture	170316_T_XY_E16	Sertoli	Blood	1
+capture	170316_T_XY_E16	Sertoli	Fetal Leydig	1
+capture	170316_T_XY_E16	Sertoli	Sertoli	122
+capture	170316_T_XY_E16	Sertoli	uncertain	1
+capture	170316_T_XY_E16	Supporting-like	Sertoli	1
+capture	170316_T_XY_E16	Supporting-like	Supporting-like	17
+capture	170316_T_XY_E16	Surface/coelomic epithelium	Sertoli	3
+capture	170316_T_XY_E16	Surface/coelomic epithelium	Surface/coelomic epithelium	88
+capture	170316_T_XY_E16	Surface/coelomic epithelium	uncertain	2
+capture	170712_T_XY_E16	Blood	Blood	125
+capture	170712_T_XY_E16	Endothelium	Blood	1
+capture	170712_T_XY_E16	Endothelium	Endothelium	40
+capture	170712_T_XY_E16	Fetal Leydig	Blood	1
+capture	170712_T_XY_E16	Fetal Leydig	Fetal Leydig	120
+capture	170712_T_XY_E16	Fetal Leydig	Interstitial progenitor	2
+capture	170712_T_XY_E16	Fetal Leydig	uncertain	2
+capture	170712_T_XY_E16	Germ Cells	Blood	9
+capture	170712_T_XY_E16	Germ Cells	Fetal Leydig	1
+capture	170712_T_XY_E16	Germ Cells	Germ Cells	103
+capture	170712_T_XY_E16	Germ Cells	Sertoli	10
+capture	170712_T_XY_E16	Germ Cells	uncertain	2
+capture	170712_T_XY_E16	Immune	Immune	31
+capture	170712_T_XY_E16	Immune	uncertain	1
+capture	170712_T_XY_E16	Interstitial progenitor	Blood	2
+capture	170712_T_XY_E16	Interstitial progenitor	Interstitial progenitor	94
+capture	170712_T_XY_E16	Interstitial progenitor	Invading Meson.	20
+capture	170712_T_XY_E16	Interstitial progenitor	Sertoli	2
+capture	170712_T_XY_E16	Interstitial progenitor	uncertain	7
+capture	170712_T_XY_E16	Perivascular	Interstitial progenitor	1
+capture	170712_T_XY_E16	Perivascular	Invading Meson.	1
+capture	170712_T_XY_E16	Perivascular	Perivascular	71
+capture	170712_T_XY_E16	Perivascular	Sertoli	3
+capture	170712_T_XY_E16	Perivascular	uncertain	4
+capture	170712_T_XY_E16	Sertoli	Fetal Leydig	1
+capture	170712_T_XY_E16	Sertoli	Sertoli	122
+capture	170712_T_XY_E16	Sertoli	uncertain	2
+capture	170712_T_XY_E16	Supporting-like	Supporting-like	19
+capture	170712_T_XY_E16	Supporting-like	uncertain	1
+capture	170712_T_XY_E16	Surface/coelomic epithelium	Interstitial progenitor	1
+capture	170712_T_XY_E16	Surface/coelomic epithelium	Sertoli	4
+capture	170712_T_XY_E16	Surface/coelomic epithelium	Supporting-like	1
+capture	170712_T_XY_E16	Surface/coelomic epithelium	Surface/coelomic epithelium	115
+capture	170712_T_XY_E16	Surface/coelomic epithelium	uncertain	4
+capture	170724_T_XY_E12	Blood	Blood	51
+capture	170724_T_XY_E12	Endothelium	Blood	1
+capture	170724_T_XY_E12	Endothelium	Endothelium	67
+capture	170724_T_XY_E12	Endothelium	Interstitial progenitor	1
+capture	170724_T_XY_E12	Germ Cells	Germ Cells	125
+capture	170724_T_XY_E12	Interstitial progenitor	Endothelium	1
+capture	170724_T_XY_E12	Interstitial progenitor	Fetal Leydig	2
+capture	170724_T_XY_E12	Interstitial progenitor	Germ Cells	1
+capture	170724_T_XY_E12	Interstitial progenitor	Interstitial progenitor	81
+capture	170724_T_XY_E12	Interstitial progenitor	Invading Meson.	10
+capture	170724_T_XY_E12	Interstitial progenitor	Supporting-like	3
+capture	170724_T_XY_E12	Interstitial progenitor	Surface/coelomic epithelium	5
+capture	170724_T_XY_E12	Interstitial progenitor	uncertain	22
+capture	170724_T_XY_E12	Invading Meson.	Blood	1
+capture	170724_T_XY_E12	Invading Meson.	Interstitial progenitor	1
+capture	170724_T_XY_E12	Invading Meson.	Invading Meson.	110
+capture	170724_T_XY_E12	Invading Meson.	Perivascular	7
+capture	170724_T_XY_E12	Invading Meson.	uncertain	6
+capture	170724_T_XY_E12	Sertoli	Sertoli	123
+capture	170724_T_XY_E12	Sertoli	Surface/coelomic epithelium	1
+capture	170724_T_XY_E12	Sertoli	uncertain	1
+capture	170724_T_XY_E12	Supporting-like	Sertoli	1
+capture	170724_T_XY_E12	Supporting-like	Supporting-like	48
+capture	170724_T_XY_E12	Supporting-like	uncertain	3
+capture	170724_T_XY_E12	Surface/coelomic epithelium	Interstitial progenitor	1
+capture	170724_T_XY_E12	Surface/coelomic epithelium	Invading Meson.	2
+capture	170724_T_XY_E12	Surface/coelomic epithelium	Surface/coelomic epithelium	120
+capture	170724_T_XY_E12	Surface/coelomic epithelium	uncertain	2
+capture	170726_T_XY_E13	Blood	Blood	125
+capture	170726_T_XY_E13	Endothelium	Blood	2
+capture	170726_T_XY_E13	Endothelium	Endothelium	122
+capture	170726_T_XY_E13	Endothelium	Sertoli	1
+capture	170726_T_XY_E13	Fetal Leydig	Fetal Leydig	121
+capture	170726_T_XY_E13	Fetal Leydig	Immune	1
+capture	170726_T_XY_E13	Fetal Leydig	Interstitial progenitor	1
+capture	170726_T_XY_E13	Fetal Leydig	Sertoli	2
+capture	170726_T_XY_E13	Germ Cells	Germ Cells	124
+capture	170726_T_XY_E13	Germ Cells	Sertoli	1
+capture	170726_T_XY_E13	Immune	Blood	3
+capture	170726_T_XY_E13	Immune	Immune	19
+capture	170726_T_XY_E13	Immune	uncertain	1
+capture	170726_T_XY_E13	Interstitial progenitor	Fetal Leydig	1
+capture	170726_T_XY_E13	Interstitial progenitor	Interstitial progenitor	82
+capture	170726_T_XY_E13	Interstitial progenitor	Invading Meson.	3
+capture	170726_T_XY_E13	Interstitial progenitor	Perivascular	1
+capture	170726_T_XY_E13	Interstitial progenitor	Supporting-like	1
+capture	170726_T_XY_E13	Interstitial progenitor	uncertain	37
+capture	170726_T_XY_E13	Invading Meson.	Interstitial progenitor	7
+capture	170726_T_XY_E13	Invading Meson.	Invading Meson.	104
+capture	170726_T_XY_E13	Invading Meson.	Sertoli	1
+capture	170726_T_XY_E13	Invading Meson.	uncertain	13
+capture	170726_T_XY_E13	Perivascular	Fetal Leydig	1
+capture	170726_T_XY_E13	Perivascular	Interstitial progenitor	3
+capture	170726_T_XY_E13	Perivascular	Invading Meson.	2
+capture	170726_T_XY_E13	Perivascular	Perivascular	95
+capture	170726_T_XY_E13	Perivascular	Supporting-like	1
+capture	170726_T_XY_E13	Perivascular	uncertain	16
+capture	170726_T_XY_E13	Sertoli	Sertoli	124
+capture	170726_T_XY_E13	Sertoli	Surface/coelomic epithelium	1
+capture	170726_T_XY_E13	Supporting-like	Interstitial progenitor	1
+capture	170726_T_XY_E13	Supporting-like	Sertoli	2
+capture	170726_T_XY_E13	Supporting-like	Supporting-like	20
+capture	170726_T_XY_E13	Supporting-like	uncertain	5
+capture	170726_T_XY_E13	Surface/coelomic epithelium	Interstitial progenitor	3
+capture	170726_T_XY_E13	Surface/coelomic epithelium	Invading Meson.	1
+capture	170726_T_XY_E13	Surface/coelomic epithelium	Sertoli	1
+capture	170726_T_XY_E13	Surface/coelomic epithelium	Supporting-like	1
+capture	170726_T_XY_E13	Surface/coelomic epithelium	Surface/coelomic epithelium	113
+capture	170726_T_XY_E13	Surface/coelomic epithelium	uncertain	6
+capture	170802_T_XY_E13	Blood	Blood	125
+capture	170802_T_XY_E13	Endothelium	Blood	3
+capture	170802_T_XY_E13	Endothelium	Endothelium	119
+capture	170802_T_XY_E13	Endothelium	Interstitial progenitor	1
+capture	170802_T_XY_E13	Endothelium	uncertain	1
+capture	170802_T_XY_E13	Fetal Leydig	Blood	1
+capture	170802_T_XY_E13	Fetal Leydig	Fetal Leydig	115
+capture	170802_T_XY_E13	Fetal Leydig	Germ Cells	3
+capture	170802_T_XY_E13	Fetal Leydig	Interstitial progenitor	2
+capture	170802_T_XY_E13	Fetal Leydig	Sertoli	1
+capture	170802_T_XY_E13	Fetal Leydig	uncertain	3
+capture	170802_T_XY_E13	Germ Cells	Blood	1
+capture	170802_T_XY_E13	Germ Cells	Germ Cells	122
+capture	170802_T_XY_E13	Germ Cells	Invading Meson.	1
+capture	170802_T_XY_E13	Germ Cells	uncertain	1
+capture	170802_T_XY_E13	Immune	Germ Cells	3
+capture	170802_T_XY_E13	Immune	Immune	10
+capture	170802_T_XY_E13	Immune	uncertain	2
+capture	170802_T_XY_E13	Interstitial progenitor	Fetal Leydig	1
+capture	170802_T_XY_E13	Interstitial progenitor	Interstitial progenitor	93
+capture	170802_T_XY_E13	Interstitial progenitor	Invading Meson.	6
+capture	170802_T_XY_E13	Interstitial progenitor	Perivascular	2
+capture	170802_T_XY_E13	Interstitial progenitor	uncertain	23
+capture	170802_T_XY_E13	Invading Meson.	Interstitial progenitor	3
+capture	170802_T_XY_E13	Invading Meson.	Invading Meson.	103
+capture	170802_T_XY_E13	Invading Meson.	Sertoli	2
+capture	170802_T_XY_E13	Invading Meson.	uncertain	17
+capture	170802_T_XY_E13	Perivascular	Interstitial progenitor	4
+capture	170802_T_XY_E13	Perivascular	Invading Meson.	1
+capture	170802_T_XY_E13	Perivascular	Perivascular	24
+capture	170802_T_XY_E13	Perivascular	Sertoli	1
+capture	170802_T_XY_E13	Perivascular	uncertain	14
+capture	170802_T_XY_E13	Sertoli	Interstitial progenitor	1
+capture	170802_T_XY_E13	Sertoli	Sertoli	122
+capture	170802_T_XY_E13	Sertoli	uncertain	2
+capture	170802_T_XY_E13	Supporting-like	Sertoli	8
+capture	170802_T_XY_E13	Supporting-like	Supporting-like	58
+capture	170802_T_XY_E13	Supporting-like	uncertain	6
+capture	170802_T_XY_E13	Surface/coelomic epithelium	Invading Meson.	1
+capture	170802_T_XY_E13	Surface/coelomic epithelium	Surface/coelomic epithelium	120
+capture	170802_T_XY_E13	Surface/coelomic epithelium	uncertain	4
+capture	170816_T_XY_E12	Blood	Blood	125
+capture	170816_T_XY_E12	Endothelium	Endothelium	121
+capture	170816_T_XY_E12	Endothelium	Sertoli	1
+capture	170816_T_XY_E12	Endothelium	uncertain	3
+capture	170816_T_XY_E12	Germ Cells	Germ Cells	125
+capture	170816_T_XY_E12	Immune	Blood	4
+capture	170816_T_XY_E12	Immune	Endothelium	1
+capture	170816_T_XY_E12	Immune	Immune	22
+capture	170816_T_XY_E12	Interstitial progenitor	Fetal Leydig	3
+capture	170816_T_XY_E12	Interstitial progenitor	Interstitial progenitor	80
+capture	170816_T_XY_E12	Interstitial progenitor	Invading Meson.	2
+capture	170816_T_XY_E12	Interstitial progenitor	Supporting-like	4
+capture	170816_T_XY_E12	Interstitial progenitor	Surface/coelomic epithelium	3
+capture	170816_T_XY_E12	Interstitial progenitor	uncertain	33
+capture	170816_T_XY_E12	Invading Meson.	Interstitial progenitor	1
+capture	170816_T_XY_E12	Invading Meson.	Invading Meson.	105
+capture	170816_T_XY_E12	Invading Meson.	Perivascular	8
+capture	170816_T_XY_E12	Invading Meson.	uncertain	11
+capture	170816_T_XY_E12	Sertoli	Blood	2
+capture	170816_T_XY_E12	Sertoli	Sertoli	120
+capture	170816_T_XY_E12	Sertoli	Supporting-like	1
+capture	170816_T_XY_E12	Sertoli	uncertain	2
+capture	170816_T_XY_E12	Supporting-like	Invading Meson.	5
+capture	170816_T_XY_E12	Supporting-like	Sertoli	2
+capture	170816_T_XY_E12	Supporting-like	Supporting-like	103
+capture	170816_T_XY_E12	Supporting-like	uncertain	11
+capture	170816_T_XY_E12	Surface/coelomic epithelium	Interstitial progenitor	1
+capture	170816_T_XY_E12	Surface/coelomic epithelium	Surface/coelomic epithelium	118
+capture	170816_T_XY_E12	Surface/coelomic epithelium	uncertain	6
+stage	E12.5	Blood	Blood	176
+stage	E12.5	Endothelium	Blood	1
+stage	E12.5	Endothelium	Endothelium	189
+stage	E12.5	Endothelium	Sertoli	1
+stage	E12.5	Endothelium	uncertain	3
+stage	E12.5	Germ Cells	Germ Cells	250
+stage	E12.5	Immune	Blood	4
+stage	E12.5	Immune	Endothelium	1
+stage	E12.5	Immune	Immune	22
+stage	E12.5	Interstitial progenitor	Endothelium	1
+stage	E12.5	Interstitial progenitor	Fetal Leydig	5
+stage	E12.5	Interstitial progenitor	Germ Cells	1
+stage	E12.5	Interstitial progenitor	Interstitial progenitor	125
+stage	E12.5	Interstitial progenitor	Invading Meson.	16
+stage	E12.5	Interstitial progenitor	Supporting-like	10
+stage	E12.5	Interstitial progenitor	Surface/coelomic epithelium	9
+stage	E12.5	Interstitial progenitor	uncertain	83
+stage	E12.5	Invading Meson.	Blood	1
+stage	E12.5	Invading Meson.	Interstitial progenitor	1
+stage	E12.5	Invading Meson.	Invading Meson.	222
+stage	E12.5	Invading Meson.	Perivascular	15
+stage	E12.5	Invading Meson.	uncertain	11
+stage	E12.5	Sertoli	Blood	2
+stage	E12.5	Sertoli	Sertoli	243
+stage	E12.5	Sertoli	Supporting-like	1
+stage	E12.5	Sertoli	Surface/coelomic epithelium	1
+stage	E12.5	Sertoli	uncertain	3
+stage	E12.5	Supporting-like	Invading Meson.	6
+stage	E12.5	Supporting-like	Sertoli	4
+stage	E12.5	Supporting-like	Supporting-like	154
+stage	E12.5	Supporting-like	uncertain	9
+stage	E12.5	Surface/coelomic epithelium	Interstitial progenitor	1
+stage	E12.5	Surface/coelomic epithelium	Invading Meson.	2
+stage	E12.5	Surface/coelomic epithelium	Surface/coelomic epithelium	239
+stage	E12.5	Surface/coelomic epithelium	uncertain	8
+stage	E13.5	Blood	Blood	250
+stage	E13.5	Endothelium	Blood	5
+stage	E13.5	Endothelium	Endothelium	242
+stage	E13.5	Endothelium	Interstitial progenitor	1
+stage	E13.5	Endothelium	Sertoli	1
+stage	E13.5	Fetal Leydig	Blood	1
+stage	E13.5	Fetal Leydig	Fetal Leydig	230
+stage	E13.5	Fetal Leydig	Germ Cells	3
+stage	E13.5	Fetal Leydig	Immune	1
+stage	E13.5	Fetal Leydig	Interstitial progenitor	4
+stage	E13.5	Fetal Leydig	Sertoli	5
+stage	E13.5	Fetal Leydig	uncertain	6
+stage	E13.5	Germ Cells	Blood	1
+stage	E13.5	Germ Cells	Germ Cells	244
+stage	E13.5	Germ Cells	Invading Meson.	1
+stage	E13.5	Germ Cells	Sertoli	1
+stage	E13.5	Germ Cells	uncertain	3
+stage	E13.5	Immune	Blood	3
+stage	E13.5	Immune	Germ Cells	2
+stage	E13.5	Immune	Immune	29
+stage	E13.5	Immune	uncertain	4
+stage	E13.5	Interstitial progenitor	Fetal Leydig	2
+stage	E13.5	Interstitial progenitor	Interstitial progenitor	154
+stage	E13.5	Interstitial progenitor	Invading Meson.	16
+stage	E13.5	Interstitial progenitor	Perivascular	2
+stage	E13.5	Interstitial progenitor	Supporting-like	1
+stage	E13.5	Interstitial progenitor	Surface/coelomic epithelium	2
+stage	E13.5	Interstitial progenitor	uncertain	73
+stage	E13.5	Invading Meson.	Interstitial progenitor	8
+stage	E13.5	Invading Meson.	Invading Meson.	213
+stage	E13.5	Invading Meson.	Sertoli	3
+stage	E13.5	Invading Meson.	uncertain	26
+stage	E13.5	Perivascular	Fetal Leydig	1
+stage	E13.5	Perivascular	Interstitial progenitor	7
+stage	E13.5	Perivascular	Invading Meson.	16
+stage	E13.5	Perivascular	Perivascular	98
+stage	E13.5	Perivascular	Sertoli	1
+stage	E13.5	Perivascular	Supporting-like	1
+stage	E13.5	Perivascular	uncertain	38
+stage	E13.5	Sertoli	Interstitial progenitor	1
+stage	E13.5	Sertoli	Sertoli	246
+stage	E13.5	Sertoli	Surface/coelomic epithelium	1
+stage	E13.5	Sertoli	uncertain	2
+stage	E13.5	Supporting-like	Interstitial progenitor	1
+stage	E13.5	Supporting-like	Sertoli	10
+stage	E13.5	Supporting-like	Supporting-like	79
+stage	E13.5	Supporting-like	uncertain	10
+stage	E13.5	Surface/coelomic epithelium	Interstitial progenitor	1
+stage	E13.5	Surface/coelomic epithelium	Invading Meson.	4
+stage	E13.5	Surface/coelomic epithelium	Sertoli	1
+stage	E13.5	Surface/coelomic epithelium	Supporting-like	1
+stage	E13.5	Surface/coelomic epithelium	Surface/coelomic epithelium	233
+stage	E13.5	Surface/coelomic epithelium	uncertain	10
+stage	E16.5	Blood	Blood	250
+stage	E16.5	Endothelium	Endothelium	76
+stage	E16.5	Endothelium	uncertain	1
+stage	E16.5	Fetal Leydig	Blood	4
+stage	E16.5	Fetal Leydig	Fetal Leydig	240
+stage	E16.5	Fetal Leydig	Interstitial progenitor	3
+stage	E16.5	Fetal Leydig	uncertain	3
+stage	E16.5	Germ Cells	Blood	18
+stage	E16.5	Germ Cells	Fetal Leydig	2
+stage	E16.5	Germ Cells	Germ Cells	197
+stage	E16.5	Germ Cells	Interstitial progenitor	1
+stage	E16.5	Germ Cells	Invading Meson.	1
+stage	E16.5	Germ Cells	Sertoli	21
+stage	E16.5	Germ Cells	uncertain	10
+stage	E16.5	Immune	Blood	3
+stage	E16.5	Immune	Immune	50
+stage	E16.5	Immune	uncertain	1
+stage	E16.5	Interstitial progenitor	Blood	2
+stage	E16.5	Interstitial progenitor	Interstitial progenitor	53
+stage	E16.5	Interstitial progenitor	Invading Meson.	77
+stage	E16.5	Interstitial progenitor	Sertoli	1
+stage	E16.5	Interstitial progenitor	Surface/coelomic epithelium	1
+stage	E16.5	Interstitial progenitor	uncertain	116
+stage	E16.5	Perivascular	Invading Meson.	8
+stage	E16.5	Perivascular	Perivascular	96
+stage	E16.5	Perivascular	Sertoli	3
+stage	E16.5	Perivascular	uncertain	4
+stage	E16.5	Sertoli	Blood	1
+stage	E16.5	Sertoli	Fetal Leydig	2
+stage	E16.5	Sertoli	Sertoli	243
+stage	E16.5	Sertoli	uncertain	4
+stage	E16.5	Supporting-like	Sertoli	1
+stage	E16.5	Supporting-like	Supporting-like	35
+stage	E16.5	Supporting-like	uncertain	2
+stage	E16.5	Surface/coelomic epithelium	Invading Meson.	8
+stage	E16.5	Surface/coelomic epithelium	Sertoli	5
+stage	E16.5	Surface/coelomic epithelium	Supporting-like	1
+stage	E16.5	Surface/coelomic epithelium	Surface/coelomic epithelium	181
+stage	E16.5	Surface/coelomic epithelium	uncertain	23
