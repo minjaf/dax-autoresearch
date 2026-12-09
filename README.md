@@ -2,7 +2,7 @@
 
 [Leading findings](FINDINGS.md) · [Project evidence](data/evidence.md) · [Single-cell inventory](data/inventory.md) · [Protocol](orchestration/protocol.md)
 
-**Stopped at the agreed usage limit.** All eight experiments have numerical results. The final scientist review was interrupted. [Final-round results](rounds/03/results.md). In the four embryonic gonads, the large deletion tracked with loss of detectable *Gk* RNA. The original Sertoli labels showed lower *Nr0b1* and higher *Sox9* in both deletion mice. Masking globin genes reduced external Blood calls from 95% to 18% and removed the consistent decrease in mean atlas-defined Sertoli *Nr0b1*. An apparent rare rete-like population failed its marker-specificity check. [Round 1 results](rounds/01/results.md)
+**Stopped at the agreed usage limit.** All eight experiments have numerical results. The weekly stop prevented all three final scientist reviews. [Final-round results](rounds/03/results.md). In the four embryonic gonads, the large deletion tracked with loss of detectable *Gk* RNA. The original Sertoli labels showed lower *Nr0b1* and higher *Sox9* in both deletion mice. Masking globin genes reduced external Blood calls from 95% to 18% and removed the consistent decrease in mean atlas-defined Sertoli *Nr0b1*. An apparent rare rete-like population failed its marker-specificity check. [Round 1 results](rounds/01/results.md)
 
 | Round | Scientist proposals and orchestrator decisions |
 | --- | --- |

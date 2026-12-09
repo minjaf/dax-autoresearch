@@ -1,0 +1,82 @@
+{
+  "author_capture_verified": true,
+  "author_stage_verified": true,
+  "captures": [
+    "170316_T_XY_E16",
+    "170712_T_XY_E16",
+    "170724_T_XY_E12",
+    "170726_T_XY_E13",
+    "170802_T_XY_E13",
+    "170816_T_XY_E12"
+  ],
+  "clean_gate_n": {
+    "baseline": 6,
+    "loose": 73,
+    "strict": 0
+  },
+  "depth_max": 127664,
+  "depth_min": 2585,
+  "depth_source": "all selected.bin triplets",
+  "depth_sum": 111280571,
+  "excluded_gate_genes": [
+    "Foxl2",
+    "Kcnj1"
+  ],
+  "excluded_gate_genes_present_in_reference": {
+    "Foxl2": true,
+    "Kcnj1": false
+  },
+  "limitations": [
+    "Atlas cells are an explicit selected subsample; stage summaries are not natural frequencies.",
+    "Captures are reported separately and are not independent-animal averaged.",
+    "Author-defined Supporting Like strata are comparisons, not histology truth.",
+    "This public reference calibration does not estimate clinical sensitivity."
+  ],
+  "max_abs_depth_difference": 632,
+  "metadata_joined": true,
+  "native_label_counts": {
+    "Blood": 676,
+    "Coelomic Epithelium": 11,
+    "Early Supporting Like": 4,
+    "Endothelium": 520,
+    "Fetal Leydig": 500,
+    "Germ Cells": 750,
+    "Immune": 119,
+    "Interst. Prog.": 500,
+    "Invading Meson.": 507,
+    "Late Interst. Prog.": 250,
+    "Late Supporting Like": 307,
+    "Meson. Tubules": 37,
+    "Mesonephric Mesenchyme": 98,
+    "Perivascular": 273,
+    "Pre-supp.": 2,
+    "Sertoli": 750,
+    "Surface Epithelium": 718
+  },
+  "panel_counts": {
+    "rete": {
+      "max": 3,
+      "mean": 0.8422451012952508
+    },
+    "sertoli": {
+      "max": 4,
+      "mean": 1.09498505479907
+    }
+  },
+  "parent_n": 3319,
+  "pax8_clean_baseline_n": 3,
+  "pax8_detected_threshold": "log1p(CP10k) > 0",
+  "pax8_gene_available": true,
+  "pax8_n": 392,
+  "reference": "Mayere et al. GSE184708; selected E01 public reference",
+  "score_gene_count": 27,
+  "score_genes_missing": [],
+  "selected_cells": 6022,
+  "selected_vs_source_depth_exact": 2152,
+  "stages": {
+    "E12.5": 1952,
+    "E13.5": 2314,
+    "E16.5": 1756
+  },
+  "xy_verified": true
+}

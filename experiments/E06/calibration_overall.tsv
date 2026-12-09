@@ -1,0 +1,21 @@
+stage	capture	native_label	available_n	selected_n	parent_n	parent_fraction	pax8_n	pax8_fraction	baseline_n	baseline_fraction	strict_n	strict_fraction	loose_n	loose_fraction	pax8_baseline_n	pax8_baseline_fraction	baseline_before_exclusion_n	baseline_before_exclusion_fraction	both_panel_counts_n	both_panel_counts_fraction	baseline_fraction_parent	strict_fraction_parent
+all	all	Adrenosymp.	14	0	0	NA	0	NA	0	NA	0	NA	0	NA	0	NA	0	NA	0	NA	NA	NA
+all	all	Blood	1169	676	21	0.031065089	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	all	Coelomic Epithelium	11	11	8	0.72727273	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	all	Early Supporting Like	4	4	3	0.75	4	1	0	0	0	0	0	0	0	0	0	0	1	0.25	0	0
+all	all	Endothelium	799	520	198	0.38076923	2	0.0038461538	0	0	0	0	0	0	0	0	0	0	6	0.011538462	0	0
+all	all	Fetal Leydig	1110	500	410	0.82	2	0.004	0	0	0	0	0	0	0	0	0	0	15	0.03	0	0
+all	all	Germ Cells	5919	750	213	0.284	132	0.176	0	0	0	0	0	0	0	0	0	0	68	0.090666667	0	0
+all	all	Granulosa	16	0	0	NA	0	NA	0	NA	0	NA	0	NA	0	NA	0	NA	0	NA	NA	NA
+all	all	Immune	127	119	8	0.067226891	2	0.016806723	0	0	0	0	0	0	0	0	0	0	2	0.016806723	0	0
+all	all	Interst. Prog.	9763	500	388	0.776	1	0.002	0	0	0	0	3	0.006	0	0	0	0	18	0.036	0	0
+all	all	Invading Meson.	1132	507	195	0.38461538	4	0.0078895464	0	0	0	0	5	0.0098619329	0	0	0	0	21	0.041420118	0	0
+all	all	Late Interst. Prog.	6121	250	152	0.608	0	0	0	0	0	0	3	0.012	0	0	0	0	15	0.06	0	0
+all	all	Late Supporting Like	307	307	269	0.8762215	174	0.56677524	4	0.013029316	0	0	34	0.11074919	3	0.009771987	8	0.026058632	53	0.17263844	0.014869888	0
+all	all	Meson. Tubules	37	37	8	0.21621622	25	0.67567568	0	0	0	0	0	0	0	0	0	0	3	0.081081081	0	0
+all	all	Mesonephric Mesenchyme	98	98	21	0.21428571	11	0.1122449	0	0	0	0	1	0.010204082	0	0	0	0	5	0.051020408	0	0
+all	all	Perivascular	280	273	79	0.28937729	2	0.0073260073	0	0	0	0	0	0	0	0	0	0	11	0.04029304	0	0
+all	all	Pre-supp.	2	2	2	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0.5	0	0
+all	all	Sertoli	6242	750	693	0.924	7	0.0093333333	1	0.0013333333	0	0	21	0.028	0	0	3	0.004	41	0.054666667	0.0014430014	0
+all	all	Supporting Like (Early + Late)	311	311	272	0.87459807	178	0.57234727	4	0.012861736	0	0	34	0.10932476	3	0.0096463023	8	0.025723473	54	0.17363344	0.014705882	0
+all	all	Surface Epithelium	2575	718	651	0.90668524	26	0.036211699	1	0.0013927577	0	0	6	0.008356546	0	0	1	0.0013927577	68	0.094707521	0.0015360983	0

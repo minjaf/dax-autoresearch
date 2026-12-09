@@ -1,0 +1,55 @@
+stage	capture	native_label	available_n	selected_n	parent_n	parent_fraction	pax8_n	pax8_fraction	baseline_n	baseline_fraction	strict_n	strict_fraction	loose_n	loose_fraction	pax8_baseline_n	pax8_baseline_fraction	baseline_before_exclusion_n	baseline_before_exclusion_fraction	both_panel_counts_n	both_panel_counts_fraction	baseline_fraction_parent	strict_fraction_parent
+E12.5	all	Adrenosymp.	12	0	0	NA	0	NA	0	NA	0	NA	0	NA	0	NA	0	NA	0	NA	NA	NA
+E12.5	all	Blood	299	176	17	0.096590909	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+E12.5	all	Coelomic Epithelium	9	9	8	0.88888889	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+E12.5	all	Early Supporting Like	3	3	2	0.66666667	3	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+E12.5	all	Endothelium	419	194	81	0.41752577	1	0.0051546392	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+E12.5	all	Fetal Leydig	7	0	0	NA	0	NA	0	NA	0	NA	0	NA	0	NA	0	NA	0	NA	NA	NA
+E12.5	all	Germ Cells	1757	250	89	0.356	12	0.048	0	0	0	0	0	0	0	0	0	0	6	0.024	0	0
+E12.5	all	Granulosa	11	0	0	NA	0	NA	0	NA	0	NA	0	NA	0	NA	0	NA	0	NA	NA	NA
+E12.5	all	Immune	35	27	3	0.11111111	0	0	0	0	0	0	0	0	0	0	0	0	1	0.037037037	0	0
+E12.5	all	Interst. Prog.	4156	249	220	0.88353414	1	0.0040160643	0	0	0	0	1	0.0040160643	0	0	0	0	13	0.052208835	0	0
+E12.5	all	Invading Meson.	505	250	110	0.44	2	0.008	0	0	0	0	2	0.008	0	0	0	0	14	0.056	0	0
+E12.5	all	Late Interst. Prog.	3	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+E12.5	all	Late Supporting Like	170	170	148	0.87058824	98	0.57647059	2	0.011764706	0	0	15	0.088235294	1	0.0058823529	2	0.011764706	18	0.10588235	0.013513514	0
+E12.5	all	Meson. Tubules	28	28	7	0.25	18	0.64285714	0	0	0	0	0	0	0	0	0	0	2	0.071428571	0	0
+E12.5	all	Mesonephric Mesenchyme	93	93	18	0.19354839	11	0.11827957	0	0	0	0	1	0.010752688	0	0	0	0	5	0.053763441	0	0
+E12.5	all	Perivascular	7	0	0	NA	0	NA	0	NA	0	NA	0	NA	0	NA	0	NA	0	NA	NA	NA
+E12.5	all	Pre-supp.	2	2	2	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0.5	0	0
+E12.5	all	Sertoli	1808	250	244	0.976	1	0.004	0	0	0	0	3	0.012	0	0	0	0	5	0.02	0	0
+E12.5	all	Supporting Like (Early + Late)	173	173	150	0.86705202	101	0.58381503	2	0.011560694	0	0	15	0.086705202	1	0.0057803468	2	0.011560694	18	0.10404624	0.013333333	0
+E12.5	all	Surface Epithelium	1278	250	245	0.98	9	0.036	0	0	0	0	2	0.008	0	0	0	0	20	0.08	0	0
+E13.5	all	Adrenosymp.	2	0	0	NA	0	NA	0	NA	0	NA	0	NA	0	NA	0	NA	0	NA	NA	NA
+E13.5	all	Blood	436	250	2	0.008	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+E13.5	all	Coelomic Epithelium	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	NA	NA
+E13.5	all	Endothelium	303	249	95	0.3815261	0	0	0	0	0	0	0	0	0	0	0	0	5	0.020080321	0	0
+E13.5	all	Fetal Leydig	595	250	204	0.816	0	0	0	0	0	0	0	0	0	0	0	0	5	0.02	0	0
+E13.5	all	Germ Cells	3531	250	35	0.14	7	0.028	0	0	0	0	0	0	0	0	0	0	3	0.012	0	0
+E13.5	all	Granulosa	3	0	0	NA	0	NA	0	NA	0	NA	0	NA	0	NA	0	NA	0	NA	NA	NA
+E13.5	all	Immune	38	38	3	0.078947368	1	0.026315789	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+E13.5	all	Interst. Prog.	5583	250	168	0.672	0	0	0	0	0	0	2	0.008	0	0	0	0	5	0.02	0	0
+E13.5	all	Invading Meson.	620	250	83	0.332	2	0.008	0	0	0	0	3	0.012	0	0	0	0	7	0.028	0	0
+E13.5	all	Late Interst. Prog.	23	0	0	NA	0	NA	0	NA	0	NA	0	NA	0	NA	0	NA	0	NA	NA	NA
+E13.5	all	Late Supporting Like	100	100	88	0.88	46	0.46	2	0.02	0	0	12	0.12	2	0.02	4	0.04	15	0.15	0.022727273	0
+E13.5	all	Meson. Tubules	9	9	1	0.11111111	7	0.77777778	0	0	0	0	0	0	0	0	0	0	1	0.11111111	0	0
+E13.5	all	Mesonephric Mesenchyme	5	5	3	0.6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+E13.5	all	Perivascular	162	162	45	0.27777778	1	0.0061728395	0	0	0	0	0	0	0	0	0	0	5	0.030864198	0	0
+E13.5	all	Sertoli	2096	250	231	0.924	2	0.008	1	0.004	0	0	13	0.052	0	0	2	0.008	16	0.064	0.0043290043	0
+E13.5	all	Supporting Like (Early + Late)	100	100	88	0.88	46	0.46	2	0.02	0	0	12	0.12	2	0.02	4	0.04	15	0.15	0.022727273	0
+E13.5	all	Surface Epithelium	1032	250	230	0.92	7	0.028	0	0	0	0	2	0.008	0	0	0	0	16	0.064	0	0
+E16.5	all	Blood	434	250	2	0.008	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+E16.5	all	Coelomic Epithelium	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	NA	NA
+E16.5	all	Early Supporting Like	1	1	1	1	1	1	0	0	0	0	0	0	0	0	0	0	1	1	0	0
+E16.5	all	Endothelium	77	77	22	0.28571429	1	0.012987013	0	0	0	0	0	0	0	0	0	0	1	0.012987013	0	0
+E16.5	all	Fetal Leydig	508	250	206	0.824	2	0.008	0	0	0	0	0	0	0	0	0	0	10	0.04	0	0
+E16.5	all	Germ Cells	631	250	89	0.356	113	0.452	0	0	0	0	0	0	0	0	0	0	59	0.236	0	0
+E16.5	all	Granulosa	2	0	0	NA	0	NA	0	NA	0	NA	0	NA	0	NA	0	NA	0	NA	NA	NA
+E16.5	all	Immune	54	54	2	0.037037037	1	0.018518519	0	0	0	0	0	0	0	0	0	0	1	0.018518519	0	0
+E16.5	all	Interst. Prog.	24	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	NA	NA
+E16.5	all	Invading Meson.	7	7	2	0.28571429	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+E16.5	all	Late Interst. Prog.	6095	249	151	0.6064257	0	0	0	0	0	0	3	0.012048193	0	0	0	0	15	0.060240964	0	0
+E16.5	all	Late Supporting Like	37	37	33	0.89189189	30	0.81081081	0	0	0	0	7	0.18918919	0	0	2	0.054054054	20	0.54054054	0	0
+E16.5	all	Perivascular	111	111	34	0.30630631	1	0.009009009	0	0	0	0	0	0	0	0	0	0	6	0.054054054	0	0
+E16.5	all	Sertoli	2338	250	218	0.872	4	0.016	0	0	0	0	5	0.02	0	0	1	0.004	20	0.08	0	0
+E16.5	all	Supporting Like (Early + Late)	38	38	34	0.89473684	31	0.81578947	0	0	0	0	7	0.18421053	0	0	2	0.052631579	21	0.55263158	0	0
+E16.5	all	Surface Epithelium	265	218	176	0.80733945	10	0.04587156	1	0.004587156	0	0	2	0.0091743119	0	0	1	0.004587156	32	0.14678899	0.0056818182	0
