@@ -1,15 +1,12 @@
 # DAX1 / NR0B1 mechanism study
 
-[Leading findings](FINDINGS.md) · [Project evidence](data/evidence.md) · [Protocol](orchestration/protocol.md)
+[Leading findings](FINDINGS.md) · [Project evidence](data/evidence.md) · [Single-cell inventory](data/inventory.md) · [Protocol](orchestration/protocol.md)
 
-**[Round 1 results](rounds/01/results.md)** · Two primary-matrix analyses have results. The external atlas and chromatin audits are running. The [four-mouse QC audit](data/inventory.md) identified a threefold depth difference in one control. The [original rete annotation audit](experiments/E02/label-audit.md) found that all 31 initial calls disappeared after cluster-majority labeling. The priority is to reanalyze embryonic mouse gonad single-cell measurements from four animals. The adult inversion cohort addresses a separate question.
+**Round 2 has started.** In the four embryonic gonads, the large deletion tracked with loss of detectable *Gk* RNA. Mature Sertoli labels showed lower *Nr0b1* and higher *Sox9* in both deletion mice. An apparent rare rete-like population failed its marker-specificity check. [Round 1 results](rounds/01/results.md)
 
-| Scientist | Idea or status |
+| Round | Scientist proposals and orchestrator decisions |
 | --- | --- |
-| [Regulatory genomics](rounds/01/genomics.md) | Separate enhancer loss, altered promoter contacts and glycerol kinase deficiency. Test cell state before interpreting locus expression. |
-| [Reproductive physiology](rounds/01/physiology.md) | Separate supporting and interstitial responses, adrenal reserve, and glycerol kinase activity. Assess each biological compartment on its own evidence. |
-| [Student](rounds/01/student.md) | Test whether a broader rete–testis cord interface can mimic a shift in supporting-cell fate. |
+| 1 | [Genomics](rounds/01/genomics.md) proposed competing regulatory mechanisms, [physiology](rounds/01/physiology.md) separated gonadal and metabolic effects, and the [student](rounds/01/student.md) proposed a rete–cord interface model. Four tests covered reference reannotation, rare states, chromatin contacts and per-animal expression. [Decisions](rounds/01/decisions.md) · [Results](rounds/01/results.md) · [Three interim reviews](rounds/01/reviews) |
+| 2 | The three reviewers prioritized stage- and cell-resolved measurements. Two computational tests can be done now: decompose the whole-gonad expression difference into changes in cell proportions and expression within states, and test whether the rare-cell marker rule recovers an appropriate public reference population. [Decisions and acceptance criteria](rounds/02/decisions.md) |
 
-The orchestrator commissioned four experiments: **E01** independent reference reannotation, **E02** rete/supporting-cell regrouping, **E03** normal promoter contacts and regulatory accessibility, and **E04** a four-animal physiology baseline using existing expression matrices. [Decisions and acceptance criteria](rounds/01/decisions.md)
-
-Scientist proposals are predictions. Reviewed evidence and per-experiment reports appear as computations finish.
+The adult inversion cohort is distinct from the embryonic deletion cohort. The project uses each animal as a biological replicate.
