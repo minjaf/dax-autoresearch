@@ -2,7 +2,7 @@
 
 [Leading findings](FINDINGS.md) · [Project evidence](data/evidence.md) · [Protocol](orchestration/protocol.md)
 
-**Round 1 — proposals and experiment setup.** The priority is to reanalyze embryonic mouse gonad single-cell measurements from four animals. The adult inversion cohort addresses a separate question.
+**Round 1 — four worker experiments in progress.** [Primary matrix and per-mouse QC](data/inventory.md). The priority is to reanalyze embryonic mouse gonad single-cell measurements from four animals. The adult inversion cohort addresses a separate question.
 
 | Scientist | Idea or status |
 | --- | --- |
