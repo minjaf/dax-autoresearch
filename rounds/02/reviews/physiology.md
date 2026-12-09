@@ -1,0 +1,5 @@
+# Physiology review
+
+Across four deletion–control comparisons (two embryos per genotype, unknown litters), both original partitions showed lower *Nr0b1* and higher *Sox9* within labeled cell mixtures. Captured cell proportions accounted for 45% of the average *Sox9* elevation under manual labels and 20% under custom labels, and opposed the *Nr0b1* decrease. Retained atlas Sertoli cells supported lower *Nr0b1* but showed mixed *Sox9*. Predominant Blood assignments weaken that cross-check. The insensitive rete gate leaves rete involvement unresolved. *Gk* transcripts were undetected in deletion cells. GK activity, fetal adrenal function and mutant promoter contacts remain untested.
+
+For round three, match Sertoli cells on maturation markers and sequencing depth, withholding *Nr0b1* and *Sox9*. Repeat after excluding hemoglobin-high cells. Lower state-matched *Nr0b1* in all four animal contrasts under both analyses would prioritize spatial validation. Disappearance or reversal with adequate shared-state coverage would weaken the hypothesis of persistent within-state *Nr0b1* dysregulation.

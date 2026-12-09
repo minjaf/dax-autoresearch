@@ -1,0 +1,5 @@
+Across two deletion and two control mice, *Gk* detection (0/16,786 and 0/9,088 versus 129/12,628 and 57/5,591 cells) supports transcript loss; metabolic causation remains untested.
+
+Within-state *Nr0b1* decreased and *Sox9* increased under manual/custom labels even without the threefold-deeper control, weakening composition alone. Early Sertoli directions were mixed; among 758 atlas-assigned Sertoli, *Nr0b1* was lower in 4/4 mouse contrasts, but *Sox9* was mixed. Maturation remains unresolved. E15.5 Sertoli ATAC showed accessibility at 1/1 *Nr0b1* and 4/8 *Gk* TSS; neither E13.5 wild-type export scored *Nr0b1/Gk/Tasl* promoter anchors. Cis loss, ectopic timing and mutant rewiring remain untested. Rete expansion is unsupported, not excluded: broad/strict gates detected 4/311 and 0/311 reference cells.
+
+Atlas transfer labeled 41,861/44,093 cells Blood. Test hemoglobin-driven misclassification by masking globins genotype-blind. Report abstentions per mouse; retain transfer only if each mouse recovers ≥80% of each independently marker-defined control class (Sertoli and blood), counting abstentions as misses.
