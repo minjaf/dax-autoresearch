@@ -1,6 +1,10 @@
 # DAX1 / NR0B1 project evidence
 
+The project asks how a structural change upstream of an intact *NR0B1* coding region could alter expression across tissues or developmental stages. Loss of normal enhancer input and gain of contacts with other enhancers are competing hypotheses.
+
 The two mouse lines answer different questions. **Dax+Long** carries a large upstream deletion involving *Gk*. Its embryonic gonads provide the developmental expression series. **Dax-short** carries a complex allele with inversions and deletions in the region targeted by a *Gk*-sparing design. Adult Dax-short males provide the reproductive, hormone and bulk RNA-seq measurements. The short line has no verified tissue-level assay of residual glycerol kinase activity.
+
+**Adult bulk RNA-seq sample key.** In the vendor sample names, `ad` means adrenal gland, `ep` means epididymis, and `t` means testis. The genotype code `c` means a control animal and `d` means a carrier of the DAX-locus inversion. This naming key applies to the adult bulk cohort.
 
 ## What the specimens show
 
