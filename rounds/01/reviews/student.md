@@ -1,0 +1,5 @@
+At E15.5, *Gk* detection only in controls supports the expected local effect of the deletion. Its role in gonadal disease remains untested. Each deletion embryo had lower *Nr0b1* and higher *Sox9* than either control in whole gonad and both Sertoli annotations. This weakens my prediction that junction expansion would raise aggregate *Nr0b1*. Sequencing depth differed, early Sertoli results were mixed, and earlier fate diversion remains untested.
+
+The small excess of mixed profiles survived depth standardization and exclusion of each embryo in turn. None of the 13 candidates had detectable *Pax8*, none passed the stricter rule, and matched random genes co-occurred more often in every mouse. These profiles provide insufficient evidence for rete expansion.
+
+**Follow-up.** Measure how far PAX8/SOX9 overlap extends into testis cords at matched junctions in intact E15.5 XY littermates, blinded to genotype. Advance the hypothesis if the domain is reproducibly wider in deletion embryos across litters. Stop if control junctions resolve clearly and embryo-level estimates exclude a prespecified biologically meaningful widening.
