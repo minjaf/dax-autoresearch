@@ -13,7 +13,7 @@ The DAX+Long merged object contains 44,093 retained cells from four male mice an
 | `var` and `raw/var` | Feature names in the index | Match features with the index of the expression slot used. |
 | `obsm` and `obsp` | PCA, UMAP, graph connectivity and distances | Precomputed project embeddings and neighbor graph. |
 
-The gene-by-mouse export contains 10,084 retained genes and one normalized expression profile for each of the four animals. Column sums range from 988,925 to 993,941 over the exported genes. It can be read without the H5AD. It is derived from the embryonic single-cell libraries. Its filename is `pdata_by_mouse_expression_matrix.csv` and its SHA-256 is `31f9e2b0b9d2e4554388a8f373053ddfce09d39cfca63cc26843d0d114ff87d`.
+The gene-by-mouse export contains 10,084 retained genes and one normalized expression profile for each of the four animals. Column sums range from 988,925 to 993,941 over the exported genes. It can be read without the H5AD. It is derived from the embryonic single-cell libraries. Its filename is `pdata_by_mouse_expression_matrix.csv`.
 
 ## Retained cells by animal
 
@@ -28,7 +28,16 @@ Every retained cell has `predicted_doublet=False`. Filtering on this flag or on 
 
 ## Normalization audit
 
-A seeded sample of six cells per mouse contained 29,259 nonzero entries. Across the 24 cells, `sum(expm1(raw.X))` ranged from 9,999.99862 to 10,000.00088. Multiplying those linear values by `obs.total_counts / 10000` gave a median absolute distance to an integer of 0.000000094, a 99th percentile of 0.00101 and a maximum of 0.373. Rounded row sums matched the stored totals in 21 of 24 cells. The other three sums fell short by up to two. A reconstruction that uses the smallest positive expression to infer a retained library depth requires the assumption that each cell has at least one gene represented by one molecule.
+Across all 44,093 cells, `sum(expm1(raw.X))` ranged from 9,999.99713 to 10,000.00312. This identifies the natural-log transform and a normalization target of 10,000. Multiplying the linearized values by the recorded `obs.total_counts / 10000` gave integer residuals below 0.001 for 97.033% of 56,562,952 stored values. The maximum residual was 0.49998. In 35,771 of 44,093 cells, the rounded values summed to the recorded QC depth.
+
+An alternative reconstruction infers the retained-feature depth of each cell from its smallest positive value. If at least one gene has a single retained molecule, the depth is `R = round(10000 / min(expm1(nonzero raw.X)))`. Rounding `expm1(raw.X) × R / 10000` gave row sums equal to `R` in **all 44,093 cells**. Of all nonzero entries 99.9902% were within 0.001 of the nearest integer, and the maximum absolute residual was 0.01313. The inferred depth equalled the recorded QC depth in 35,677 cells and was lower by 1–22 molecules in 8,416 cells. Raw barcoded reads or the primary counting output would be needed to verify the original molecule assignments. Label these quantities **inferred retained-feature counts** wherever used.
+
+| Animal | Cells with inferred depth equal to recorded depth | Range of inferred minus recorded depth | Largest residual using recorded depth | Largest residual using inferred depth |
+| --- | ---: | ---: | ---: | ---: |
+| 1A5 | 14,530 / 16,786 | −9 to 0 | 0.49903 | 0.00876 |
+| 1B4 | 10,459 / 12,628 | −16 to 0 | 0.49982 | 0.00604 |
+| 2B6 | 3,650 / 5,591 | −20 to 0 | 0.49991 | 0.00558 |
+| 2C3 | 7,038 / 9,088 | −22 to 0 | 0.49998 | 0.01313 |
 
 The count-depth audit can be repeated with `python audit_h5ad.py INPUT.h5ad --out summary.json`. It reads the CSR arrays and observation metadata and reports aggregate QC and reconstruction residuals by animal.
 
