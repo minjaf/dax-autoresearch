@@ -1,0 +1,37 @@
+scope	mouse	genotype	gene	matched_feature	cells	detected_cells	detection_fraction	all_cell_mean_expm1	status
+whole gonad	1A5	deletion	Nr0b1	Nr0b1	16786	129	0.00768497557	0.0277473849	measured
+whole gonad	1A5	deletion	Gk	Gk	16786	0	0	0	measured zero
+whole gonad	1A5	deletion	Sox9	Sox9	16786	2105	0.125402121	0.580732303	measured
+whole gonad	2C3	deletion	Nr0b1	Nr0b1	9088	70	0.00770246479	0.0254905211	measured
+whole gonad	2C3	deletion	Gk	Gk	9088	0	0	0	measured zero
+whole gonad	2C3	deletion	Sox9	Sox9	9088	1106	0.121698944	0.621855633	measured
+whole gonad	1B4	wild_type	Nr0b1	Nr0b1	12628	132	0.0104529617	0.0348394506	measured
+whole gonad	1B4	wild_type	Gk	Gk	12628	129	0.0102153944	0.0265413242	measured
+whole gonad	1B4	wild_type	Sox9	Sox9	12628	1131	0.0895628761	0.399641374	measured
+whole gonad	2B6	wild_type	Nr0b1	Nr0b1	5591	77	0.0137721338	0.0345569192	measured
+whole gonad	2B6	wild_type	Gk	Gk	5591	57	0.0101949562	0.0213796381	measured
+whole gonad	2B6	wild_type	Sox9	Sox9	5591	568	0.101591844	0.376772998	measured
+manual / sertoli cells	1A5	deletion	Nr0b1	Nr0b1	218	12	0.0550458716	0.0650011043	measured
+manual / sertoli cells	1A5	deletion	Gk	Gk	218	0	0	0	measured zero
+manual / sertoli cells	1A5	deletion	Sox9	Sox9	218	161	0.73853211	2.51894745	measured
+manual / sertoli cells	2C3	deletion	Nr0b1	Nr0b1	95	2	0.0210526316	0.0124582923	measured
+manual / sertoli cells	2C3	deletion	Gk	Gk	95	0	0	0	measured zero
+manual / sertoli cells	2C3	deletion	Sox9	Sox9	95	66	0.694736842	2.91748958	measured
+manual / sertoli cells	1B4	wild_type	Nr0b1	Nr0b1	166	15	0.0903614458	0.0798559252	measured
+manual / sertoli cells	1B4	wild_type	Gk	Gk	166	4	0.0240963855	0.0199979048	measured
+manual / sertoli cells	1B4	wild_type	Sox9	Sox9	166	117	0.704819277	2.22763443	measured
+manual / sertoli cells	2B6	wild_type	Nr0b1	Nr0b1	56	6	0.107142857	0.0870781637	measured
+manual / sertoli cells	2B6	wild_type	Gk	Gk	56	1	0.0178571429	0.0115670054	measured
+manual / sertoli cells	2B6	wild_type	Sox9	Sox9	56	40	0.714285714	2.12242987	measured
+manual / early sertoli cells	1A5	deletion	Nr0b1	Nr0b1	2684	29	0.010804769	0.0640581646	measured
+manual / early sertoli cells	1A5	deletion	Gk	Gk	2684	0	0	0	measured zero
+manual / early sertoli cells	1A5	deletion	Sox9	Sox9	2684	604	0.225037258	1.4986763	measured
+manual / early sertoli cells	2C3	deletion	Nr0b1	Nr0b1	1255	19	0.0151394422	0.080446265	measured
+manual / early sertoli cells	2C3	deletion	Gk	Gk	1255	0	0	0	measured zero
+manual / early sertoli cells	2C3	deletion	Sox9	Sox9	1255	371	0.29561753	2.30291364	measured
+manual / early sertoli cells	1B4	wild_type	Nr0b1	Nr0b1	1443	16	0.0110880111	0.0572546433	measured
+manual / early sertoli cells	1B4	wild_type	Gk	Gk	1443	9	0.00623700624	0.033004139	measured
+manual / early sertoli cells	1B4	wild_type	Sox9	Sox9	1443	304	0.210672211	1.56705398	measured
+manual / early sertoli cells	2B6	wild_type	Nr0b1	Nr0b1	653	10	0.0153139357	0.0734435584	measured
+manual / early sertoli cells	2B6	wild_type	Gk	Gk	653	1	0.00153139357	0.00588771042	measured
+manual / early sertoli cells	2B6	wild_type	Sox9	Sox9	653	193	0.295558959	2.01009682	measured
