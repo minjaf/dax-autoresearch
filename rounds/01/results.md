@@ -1,0 +1,10 @@
+# Round 1 results
+
+| Experiment | Observed result | Interpretation |
+| --- | --- | --- |
+| E01 · External atlas | Six XY reference captures selected from GSE184708 across E12.5, E13.5 and E16.5. Capture- and stage-held-out evaluation and project transfer are running. | Await validation by lineage and the proportion of uncertain cells before interpreting genotypes. |
+| E02 · Rete and supporting-cell regrouping | The deletion animals contributed 8/2,649 and 2/1,200 mixed-marker cells in the eligible population, controls 2/1,655 and 1/615. The depth-standardized group difference was +0.101 percentage points. All 13 cells lacked detected Pax8. Matched random genes co-occurred more frequently in each mouse. | The broader signature is rare and nonspecific. Expansion of a defined rete compartment remains unsupported. An earlier [audit](../../experiments/E02/label-audit.md) shows how the labels change after majority voting. |
+| E03 · Cis regulation | Wild-type promoter contacts and accessibility are being checked for bait coverage, aliases and cell-type-specific thresholds. | These data can prioritize candidate regions. Regulation in the deletion animals requires separate evidence. |
+| E04 · [Primary expression](../../experiments/E04/cell_check.tsv) | Gk was undetected in both deletion mice (0/16,786 and 0/9,088 cells), compared with 129/12,628 and 57/5,591 in controls. Each deletion mouse showed lower mean Nr0b1 and higher mean Sox9 across the whole gonad and in manually labeled Sertoli cells. The early Sertoli subset showed mixed results. | Gk detection fits the long-deletion genotype. Two groups in older pseudobulk tables show trace mutant Gk values of unresolved origin. These results concern late embryonic expression. |
+
+Four animals provide four biological replicates. One control has a median of 5,987 counts per cell versus 1,668–1,770 in the other three. Developmental timing, cell composition and depth remain competing explanations. All three scientists were asked to review the results already available and identify their next discriminating test.
