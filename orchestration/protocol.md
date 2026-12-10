@@ -12,4 +12,4 @@ Every experiment records input versions, code, outputs, quality checks and a dec
 
 ## Stopping
 
-Stop after three rounds, when further experiments cannot resolve the question, or when weekly ChatGPT work remaining falls below 5%. Query the live weekly quota before each model turn and track it during execution. If the remaining balance cannot be verified, pause new model calls. Record the reason for stopping and any unfinished experiments.
+The project ends after three experimental rounds and their reviews, or earlier if further computation cannot resolve the question. As of 10 December 2026, the remaining usage percentage imposes no stopping condition. The earlier pause and the subsequent completion status are recorded in the [round 3 report](../rounds/03/results.md).
