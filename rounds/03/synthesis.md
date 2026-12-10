@@ -1,0 +1,13 @@
+# What the three rounds resolve
+
+The long deletion leaves a clear RNA signature for *Gk*. Its effect on gonadal sex determination remains open. The late XY mouse gonads had lower average *Nr0b1* and higher *Sox9* in both deletion animals than in either control. These four embryos do not tell us whether *Nr0b1* rose transiently earlier in the supporting lineage, fell within matched cells, or changed because the samples contained different developmental states. [Whole-gonad measurements](../../experiments/E04) · [Cell-proportion analysis](../../experiments/E05)
+
+| Question | Evidence | Discriminating measurement |
+| --- | --- | --- |
+| Does the deletion change *Nr0b1* within the supporting lineage? | A globin-masked classifier missed its Sertoli recovery criterion in all four animals. The maturation- and depth-matched expression comparison had no common group of cells across all four. | Count *Nr0b1* transcripts per anatomically identified supporting cell in stage-matched deletion and control littermates across sex determination, including E12.5 and E15.5. Quantify cell-state proportions in the same sections. An early increase followed by a later decrease would support a timing-dependent model. A reproducible within-state decrease would support loss of expression. |
+| Could a change in the rete–cord junction explain the signal? | The strict marker rule detected none of 311 external supporting-like cells. Its null result in the project leaves this anatomical hypothesis open. | In blinded sections, measure PAX8, SOX9 and FOXL2 by distance from the junction. A broader overlap confined to the junction would favor rete expansion. Early loss of SOX9 in cord interiors followed by FOXL2 expression would favor a change in cell fate. |
+| Could GK contribute separately to the metabolic phenotype? | Two deletion gonads had zero detectable *Gk* RNA in the retained matrix. The adult inversion is a different allele. The embryonic series contains no direct GK activity or adrenal function measurement. | Pair a direct glycerol kinase activity assay with a glycerol-handling measurement in the deletion cohort. Gonad RNA alone cannot distinguish a primary GK defect from secondary endocrine effects. |
+
+Normal chromatin accessibility at the *Nr0b1* promoter supports testing its regulatory inputs. Neither published normal contact map resolves its partners, so the direction of a patient-specific regulatory effect remains undetermined. [Chromatin audit](../../experiments/E03) · [Marker calibration](../../experiments/E06) · [Final validation](results.md)
+
+[Regulatory genomics review](reviews/genomics.md) · [Reproductive physiology review](reviews/physiology.md) · [Student review](reviews/student.md)

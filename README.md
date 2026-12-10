@@ -2,7 +2,7 @@
 
 [Leading findings](FINDINGS.md) · [Project evidence](data/evidence.md) · [Single-cell inventory](data/inventory.md) · [Protocol](orchestration/protocol.md)
 
-**Round 3 has resumed.** All eight experiments have numerical results. The original scientists are reviewing the final evidence, and the last two worker analyses are being checked. [Final-round results](rounds/03/results.md). In the four embryonic gonads, the large deletion tracked with loss of detectable *Gk* RNA. The original Sertoli labels showed lower *Nr0b1* and higher *Sox9* in both deletion mice. Masking globin genes reduced external Blood calls from 95% to 18% and removed the consistent decrease in mean atlas-defined Sertoli *Nr0b1*. An apparent rare rete-like population failed its marker-specificity check. [Round 1 results](rounds/01/results.md)
+**All three final reviews and both worker checks are in.** The original results reproduced. A final sensitivity check asks whether relaxing the 5% globin cutoff changes which mice can be compared. [Scientific synthesis](rounds/03/synthesis.md). [Final-round results](rounds/03/results.md). In the four embryonic gonads, the large deletion tracked with loss of detectable *Gk* RNA. The original Sertoli labels showed lower *Nr0b1* and higher *Sox9* in both deletion mice. Masking globin genes reduced external Blood calls from 95% to 18% and removed the consistent decrease in mean atlas-defined Sertoli *Nr0b1*. An apparent rare rete-like population failed its marker-specificity check. [Round 1 results](rounds/01/results.md)
 
 | Round | Scientist proposals and orchestrator decisions |
 | --- | --- |
