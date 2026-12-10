@@ -21,3 +21,5 @@ The maturation score was the mean log-normalized expression of *Amh*, *Dhh*, *Dm
 For each cell, the globin fraction divides the sum of linearized expression of eight globin genes (*Hba-a1*, *Hba-a2*, *Hba-x*, *Hbb-bh1*, *Hbb-bh2*, *Hbb-bs*, *Hbb-bt*, *Hbb-y*) by the sum of linearized expression across all 20,860 native features. Each value is transformed with `expm1` before summation. The directly measured all-feature totals across 44,093 cells ranged from 9,999.99713 to 10,000.00312. The outcome is mean linearized *Nr0b1* normalized per 10,000, with detection defined as a positive value.
 
 The analysis treats each mouse as a biological replicate. It preserves missing comparisons and records eligible cells, support, coverage and both outcome readouts. Run `python match.py STAGED_DATA OUTPUT_DIRECTORY`. [Analysis code](match.py)
+
+[Post hoc sensitivity across six globin settings](globin-sensitivity.md)

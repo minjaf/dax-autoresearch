@@ -7,3 +7,7 @@ Both deletion gonads had lower mean *Nr0b1* and higher *Sox9* than either contro
 Wild-type Sertoli chromatin was accessible at the *Nr0b1* and 4/8 *Gk* start sites. Both contact lists showed *Wt1* contacts but lacked scored *Nr0b1/Gk/Tasl* promoter anchors. Neither enhancer loss nor patient-specific rewiring was demonstrated.
 
 I would prioritize **spatial *Nr0b1* transcript counts per independently identified supporting-lineage cell** in stage-matched XY deletion and control embryos spanning sex determination. Mouse-level comparisons could distinguish transient early elevation from sustained reduction without relying on transcriptomic labels or whole-gonad composition.
+
+## Addendum after the globin cutoff analysis
+
+The primary 5% globin cutoff and the 7.5% cutoff yielded no supported four-mouse estimate; at 10%, 15%, 20% and without exclusion, matched mean *Nr0b1* was lower in 4/4 comparisons under manual Sertoli labels and 3/4 under custom labels, while early manual labels shifted from 4/4 at 10% to 2/4 thereafter. This post hoc consistency modestly strengthens the evidence for lower *Nr0b1* within broadly labeled Sertoli cells, but the comparisons reuse two mice per genotype: the whole-gonad pattern remains better supported than a persistent lineage-specific change. The priority remains spatial *Nr0b1* transcript counts per independently identified supporting-lineage cell in stage-matched deletion and control embryos across sex determination, to distinguish sustained reduction from altered timing.
