@@ -1,6 +1,6 @@
 # Research protocol
 
-Three independently prompted scientists use GPT-6.2 Astra at ultra reasoning effort. A regulatory genomicist, a developmental physiologist and a student each identify evidence, alternatives and tests that could change their minds. They receive a common report after each round. The orchestrator merges overlapping tests and assigns detailed briefs to low-effort Luna Codex workers on the compute node.
+Three independent scientist sessions began with GPT-6.2 Astra at ultra effort. The extension requests GPT-6.3 Astra at ultra effort for the same research roles. A regulatory genomicist, a developmental physiologist and a student each identify evidence, alternatives and tests that could change their minds. They receive a common report after each round. The orchestrator merges overlapping tests and assigns detailed briefs to low-effort Luna Codex workers on the compute node.
 
 ## Single-cell analysis
 
@@ -10,6 +10,6 @@ Establish matrix provenance and raw count availability first. Preserve animal an
 
 Every experiment records input versions, code, outputs, quality checks and a decision. Public files contain de-identified summaries, public literature and reproducible code. Raw reads, individual clinical material, private communications and internal access details stay off GitHub. Discovery claims require an explicit comparison, appropriate control and independent review.
 
-## Stopping
+## Extension and stopping
 
-The project ends after three experimental rounds and their reviews, or earlier if further computation cannot resolve the question. As of 10 December 2026, the remaining usage percentage imposes no stopping condition. The earlier pause and the subsequent completion status are recorded in the [round 3 report](../rounds/03/results.md).
+Rounds 4–6 cover the wider project. All three scientists receive the evidence from the previous round. The orchestrator prioritizes nonredundant tests and records both supported and unresolved predictions. End after round 6, earlier if all three agree there is no informative test left, or immediately at the investigator's usage boundary. The private runtime tracks the live weekly allowance. The earlier pause and its subsequent resolution are recorded in the [round 3 report](../rounds/03/results.md).
