@@ -2,7 +2,7 @@
 
 [Leading findings](FINDINGS.md) · [Validation plan](VALIDATION.md) · [Project evidence](data/evidence.md) · [Extended inventory](rounds/04/inventory.md) · [Protocol](orchestration/protocol.md)
 
-**Round 6 is underway.** The embryo recount and human chromatin analyses are complete. The full 23-library adult RNA analysis is running. [Initial test of local transcription](experiments/E24)
+**Round 6 is underway.** The embryo recount and human chromatin analyses are complete. As of 16:41 UTC on 15 December, 30 of 46 read files passed checksums and 15 of 23 adult libraries were quantified at full depth. The [full-depth analysis](experiments/E21/METHODS.md) requires the complete matched cohort. [Initial test of local transcription](experiments/E24)
 
 | Round | Research question and record |
 | --- | --- |
