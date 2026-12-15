@@ -10,6 +10,6 @@
 | 2 | Could cell proportions or a poorly performing marker panel explain the expression results? [Results](rounds/02/results.md) · [Reviews](rounds/02/reviews) |
 | 3 | Independent marker checks and maturation matching showed why the inferred Sertoli effect depends on cell labels and globin. [Synthesis](rounds/03/synthesis.md) · [Reviews](rounds/03/reviews) |
 | 4 | Structure, RNA, qPCR, steroids, motility and testis images. [Proposals](rounds/04/plan.md) · [Results and reviews](rounds/04/results.md) |
-| 5 | Can cell mixtures, read mapping, developmental timing or altered steroid synthesis explain the results? [Six tests](rounds/05/plan.md) |
+| 5 | Can cell mixtures, read mapping, developmental timing or altered steroid synthesis explain the results? [Six tests](rounds/05/plan.md) · [Paired RNA](experiments/E16) · [Duct signatures](experiments/E15) · [Human expression](experiments/E19) |
 
 The embryonic long deletion and adult complex inversion are separate mouse models. Each animal is a biological replicate.

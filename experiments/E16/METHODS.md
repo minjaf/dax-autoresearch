@@ -1,0 +1,16 @@
+# Methods for E16
+
+Use an authorized private [E09](../E09/README.md) working directory. Keep both sets of scripts there. Run E09 with `--pairs 2000000 --output p2000k` and generate the downstream E09 gene tables. The private tab-separated slide transcription has fields `tissue`, `symbol`, `log2FC`, and `padj`, with tissue codes t, ep and ad. The analysis requires SciPy in addition to the E09 dependencies, a C++17 compiler, zlib headers and curl.
+
+```bash
+bash run.sh p2000k original_deg.tsv
+python test_unique.py
+```
+
+Repeat with `full` in place of `p2000k` once E09 has verified and quantified all full libraries. Use a new analysis directory if reference or read filters change.
+
+- **Reference.** [GENCODE mouse M25](https://www.gencodegenes.org/mouse/release_M25.html) transcripts, matched GTF and GRCm38 primary assembly. The genomic FASTA MD5 in run.sh is the checksum computed on the downloaded gzip.
+- **Evidence.** [seeds.py](seeds.py) generates annotated exon 31-mers and junction 31-mers with at least ten bases on each side. [unique.cpp](unique.cpp) removes exact matches to other transcript symbols in either orientation. Exon seeds must occur exactly once across the primary genome, at their annotated position. Junction seeds must have zero contiguous genomic matches. This retained 1,748 exon and 12 junction seeds for *Nr0b1*, 6,895 and 282 for *Gk*, 1,801 and zero for *Gk2*, 1,828 and zero for *Gykl1* and 7,732 and 216 for *Gk5*. These counts represent k-mers, with many overlapping k-mers per splice site. Unannotated variants and near matches remain possible.
+- **Counting.** R1 antisense, R2 sense. One exact seed on one mate suffices for primary support. Fragments matching distinct assayed genes are discarded (four of 46 million pairs at the checkpoint). [scan.py](scan.py) checks total paired-read counts against E09. [read_check.py](read_check.py) counts each paired fragment once per evidence category, uses non-overlapping read slices and tests paired tissue contrasts with the E09 mouse-label permutation. [test_unique.py](test_unique.py) checks orientation, splice support, duplicated genomic sequences, other-transcript matches and paired counting on a deterministic fixture.
+- **Mixing.** [mixing.py](mixing.py) selects the top 20 median control donor TPM values among genes with donor minimum ≥250 TPM and recipient maximum below 1% of that minimum. Locus genes and glycerol kinase paralogs are excluded. The maximum carrier recipient panel sum divided by the minimum among all sampled donor organs gives a diagnostic upper estimate under linear whole-organ mixing. The fraction required for each target equals the shift in recipient mean divided by the difference between control donor and control recipient means. These estimates depend on the observed donor range and do not constrain isolated cell or RNA fractions.
+- **Slide comparison.** [matches.py](matches.py) compares signed reported effects against group differences in mean log₂(TPM + 1). The sterol subset comprises *Sqle, Mvd, Cyp51, Fdft1, Msmo1, Idi1, Hmgcs1, Fdps, Hsd17b7* and *Lss*. The adrenal sensitivity analysis drops the degraded control and then repeats each individual omission. Quantification pipelines and effect scales differ.
