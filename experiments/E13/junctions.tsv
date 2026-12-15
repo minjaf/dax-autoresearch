@@ -1,0 +1,4 @@
+assay	split_ends	mode_split_ends	mode_qnames	strand_relation	mm39_left_end	mm39_right_boundary	mm10_left_end	mm10_right_boundary	modal_query_excess_bp
+deletion	364	361	296	same	84758665	85117364	85715059	86073758	2
+inversion	249	248	173	opposite	84758841	85117362	85715235	86073756	-1
+right_locus	0	0	0	NA	NA	NA	NA	NA	NA
