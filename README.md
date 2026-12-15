@@ -9,6 +9,6 @@
 | 1 | The [genomicist](rounds/01/genomics.md), [physiologist](rounds/01/physiology.md) and [student](rounds/01/student.md) proposed regulatory, endocrine and rete–cord mechanisms. [Results](rounds/01/results.md) · [Reviews](rounds/01/reviews) |
 | 2 | Could cell proportions or a poorly performing marker panel explain the expression results? [Results](rounds/02/results.md) · [Reviews](rounds/02/reviews) |
 | 3 | Independent marker checks and maturation matching showed why the inferred Sertoli effect depends on cell labels and globin. [Synthesis](rounds/03/synthesis.md) · [Reviews](rounds/03/reviews) |
-| 4 | Reconstruct the clinical and model alleles and establish what each available measurement can support. [Source audit](rounds/04/inventory.md) · [Three proposals and six tests](rounds/04/plan.md) |
+| 4 | Reconstruct the clinical and model alleles and establish what each available measurement can support. [Source audit](rounds/04/inventory.md) · [Three proposals and six tests](rounds/04/plan.md) · [qPCR](experiments/E10) · [Histology](experiments/E12) |
 
 The embryonic long deletion and adult complex inversion are separate mouse models. Each animal is a biological replicate.
