@@ -1,0 +1,12 @@
+region	status_across_masks	cCRE_registry
+Interval_106674	lost	EH38E2748319_pELS,CTCF-bound|EH38E2748320_PLS,CTCF-bound|EH38E2748321_PLS|EH38E2748322_pELS,CTCF-bound
+Interval_106675	lost	EH38E2748309_dELS|EH38E2748310_pELS
+Interval_106676	lost	EH38E2748278_DNase-H3K4me3,CTCF-bound
+Interval_106677	lost	EH38E2748252_dELS,CTCF-bound
+Interval_106678	lost	none
+Interval_106679	lost	none
+Interval_106680	retained	EH38E2748244_dELS
+Interval_106681	retained	none
+Interval_106682	retained	EH38E2748230_dELS
+Interval_106683	retained	EH38E2748223_PLS,CTCF-bound|EH38E2748224_pELS,CTCF-bound|EH38E2748225_pELS,CTCF-bound|EH38E2748226_PLS,CTCF-bound
+B08_hepatic_ABC	retained	EH38E2748370_pELS

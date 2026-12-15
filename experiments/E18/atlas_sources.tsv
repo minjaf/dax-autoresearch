@@ -1,0 +1,17 @@
+cluster	url	sha256
+AG_c0	https://human-dev-multiome-atlas.s3.amazonaws.com/tracks/Adrenal_c0/Adrenal_c0__peaks_bpnet.narrowPeak.gz	defe556e6928b841ddd15e6da6edabadbd04c59c306d66377f38bcd1c9f2f0d7
+AG_c0	https://human-dev-multiome-atlas.s3.amazonaws.com/tracks/Adrenal_c0/Adrenal_c0_ABC_threshold0.013.longrange.sorted.gz	58c310d20814908487847e786fcb1c6d345e60233d26997eb0accedd33859452
+AG_c1	https://human-dev-multiome-atlas.s3.amazonaws.com/tracks/Adrenal_c1/Adrenal_c1__peaks_bpnet.narrowPeak.gz	5139e6dac4b33335782d89fb28e5e63bffa8cd953af54388838a551aef4fab33
+AG_c1	https://human-dev-multiome-atlas.s3.amazonaws.com/tracks/Adrenal_c1/Adrenal_c1_ABC_threshold0.013.longrange.sorted.gz	2a3eb27f6f4c0e50466e98cd78ebb50abe0863416e184f58d5aca8e8d27712d1
+AG_c2	https://human-dev-multiome-atlas.s3.amazonaws.com/tracks/Adrenal_c2/Adrenal_c2__peaks_bpnet.narrowPeak.gz	d1f57d7e1e37fb6d0655ee048edd0231ae87a9e512df4ddfe98da10ba10384b0
+AG_c2	https://human-dev-multiome-atlas.s3.amazonaws.com/tracks/Adrenal_c2/Adrenal_c2_ABC_threshold0.013.longrange.sorted.gz	6ec570fdd26b5d90be2ea97e58da05c5c84c744586f3aaee3a93f10deeb66e32
+AG_c3	https://human-dev-multiome-atlas.s3.amazonaws.com/tracks/Adrenal_c3/Adrenal_c3__peaks_bpnet.narrowPeak.gz	8b5a49a00bd7ab9498f48b75cf6594f42612b41f299365297993a8b2235406d3
+AG_c3	https://human-dev-multiome-atlas.s3.amazonaws.com/tracks/Adrenal_c3/Adrenal_c3_ABC_threshold0.013.longrange.sorted.gz	34e241069cad176f3aa9c1d52ea4ee8cfb61c2e5c9ee6efc460349fe4b742c13
+LI_c1	https://human-dev-multiome-atlas.s3.amazonaws.com/tracks/Liver_c1/Liver_c1__peaks_bpnet.narrowPeak.gz	81cedb43f7ba611a9e71e722353ad29c8ca61f185372e7a52c508e010facadd4
+LI_c1	https://human-dev-multiome-atlas.s3.amazonaws.com/tracks/Liver_c1/Liver_c1_ABC_threshold0.013.longrange.sorted.gz	7d505f3bb3259bdf3c85aedaa0ac59ee4cc390b4eeefa3f9bb922ce6b8cebc59
+LI_c3	https://human-dev-multiome-atlas.s3.amazonaws.com/tracks/Liver_c3/Liver_c3__peaks_bpnet.narrowPeak.gz	0c4d6c9463aeb3d098d25e1b1451312e9a15ac3ccaf5fa97d171cb3c74b20821
+LI_c3	https://human-dev-multiome-atlas.s3.amazonaws.com/tracks/Liver_c3/Liver_c3_ABC_threshold0.013.longrange.sorted.gz	6c7dbe9a957eba3c81a183b9a80faaa8903f455424bd0552e86e712676eabf3f
+LI_c4	https://human-dev-multiome-atlas.s3.amazonaws.com/tracks/Liver_c4/Liver_c4__peaks_bpnet.narrowPeak.gz	c5a99a643c890094123cbad494367609b5b872db9c4422acae0ca888804fec6f
+LI_c4	https://human-dev-multiome-atlas.s3.amazonaws.com/tracks/Liver_c4/Liver_c4_ABC_threshold0.013.longrange.sorted.gz	ef930410f7d7aa378b3d8503532ba81531643c34e82d71c2a65d2fba7026e7c6
+LI_c6	https://human-dev-multiome-atlas.s3.amazonaws.com/tracks/Liver_c6/Liver_c6__peaks_bpnet.narrowPeak.gz	43c37a0e92842561396f9a663643033bc6086e04d77431985de44c063e597efb
+LI_c6	https://human-dev-multiome-atlas.s3.amazonaws.com/tracks/Liver_c6/Liver_c6_ABC_threshold0.013.longrange.sorted.gz	2f9618c2199d59f8f1e558589bff85f7dd001bab647ecabc7e2088893e30e781

@@ -1,0 +1,9 @@
+cluster	NR0B1_links	from_lost	from_hot_pair	from_block08	block08_TASL	block08_TAB3	block08_NR0B1_score	peaks_block08	peaks_hot_pair	peaks_NR0B1_TSS	peaks_GK_TSS	farthest_NR0B1_center_bp
+AG_c0	9	0	0	0	0	0	NA	0	0	1	2	25412
+AG_c1	9	0	0	0	0	0	NA	0	0	1	1	25412
+AG_c2	9	0	0	0	0	0	NA	0	0	1	1	25412
+AG_c3	10	0	0	0	0	0	NA	0	0	1	3	25412
+LI_c1	10	5	0	1	1	1	0.038481	1	1	1	3	1028121
+LI_c3	12	8	0	1	0	1	0.057708	1	1	0	2	1028121
+LI_c4	10	4	0	1	1	1	0.043945	1	1	0	2	1028121
+LI_c6	0	0	0	0	1	1	NA	1	1	0	3	NA
