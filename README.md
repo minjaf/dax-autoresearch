@@ -11,6 +11,6 @@
 | 3 | Independent marker checks and maturation matching showed why the inferred Sertoli effect depends on cell labels and globin. [Synthesis](rounds/03/synthesis.md) · [Reviews](rounds/03/reviews) |
 | 4 | Structure, RNA, qPCR, steroids, motility and testis images. [Proposals](rounds/04/plan.md) · [Results and reviews](rounds/04/results.md) |
 | 5 | Tested tissue mixing, RNA specificity, developmental timing and adrenal sterol synthesis. [Results and three reviews](rounds/05/results.md) |
-| 6 | Which cells express the RNA, which elements survive and which physiological tests can distinguish causes? [Final experiments](rounds/06/plan.md) · [Embryo recount](experiments/E22) · [Human co-accessibility](experiments/E23/REPORT.md) |
+| 6 | Which cells express the RNA, which elements survive and which physiological tests can distinguish causes? [Final experiments](rounds/06/plan.md) · [Embryo recount](experiments/E22) · [Human co-accessibility](experiments/E23/REPORT.md) · [Adrenal and image controls](experiments/E25) · [Tissue mixtures](experiments/E26) |
 
 The embryonic long deletion and adult complex inversion are separate mouse models. Each animal is a biological replicate.
