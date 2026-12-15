@@ -1,0 +1,10 @@
+tissue score n(C,D) median-log2TPM-difference within C / D signed pairs | combined signed/total P permutations | date+group signed/total P permutations
+ad sterol [3, 4] 0.856 [1, 2] 3/9 0.5833 144 3/3 0.25 8
+ad entry [3, 4] 0.241 [-1, 0] -1/9 1.0 144 1/3 1.0 8
+ad downstream [3, 4] 0.194 [-1, 0] -1/9 1.0 144 1/3 1.0 8
+t entry [4, 4] -0.338 [4, 0] 4/12 0.4826 576 2/4 0.625 16
+t downstream [4, 4] 0.079 [0, 4] 4/12 0.4826 576 0/4 1.0 16
+ad_excluding_degraded sterol [2, 4] 1.223 [1, 2] 3/7 0.5417 48 3/3 0.25 8
+ad_excluding_degraded entry [2, 4] 0.578 [1, 0] 1/7 1.0 48 1/3 1.0 8
+ad_excluding_degraded downstream [2, 4] 0.46 [1, 0] 1/7 1.0 48 1/3 1.0 8
+Holm within-group p across five [1.0, 1.0, 1.0, 1.0, 1.0]
