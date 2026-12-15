@@ -13,7 +13,7 @@ The short allele has independent alignment and reconstruction evidence for A+, C
 |*Gk*|Partial loss, 6 of 8 M25 transcription starts removed at founder boundaries|Gene and accessible promoter retained|
 |*Tasl*, *Gm14762*, *Samt3*|Canonical spans lost|Canonical spans reversed together in E|
 |Predicted *Tasl* XM_011247682.2|Lost|First exon outside E, subsequent exons and coding sequence reversed in E|
-|[E03](../E03/REPORT.md) internal XY Sertoli peaks P2 and P3|Both lost|Distance to *Nr0b1* rises from 215 to 304 kb and from 157 to 363 kb|
+|[E03](../E03/README.md) internal XY Sertoli peaks P2 and P3|Both lost|Distance to *Nr0b1* rises from 215 to 304 kb and from 157 to 363 kb|
 |Proximal P4 and promoter P5|Retained|Retained|
 
 The extended *Tasl* model places a 72 bp first exon in the *Gk* promoter peak P1. It is a predicted isoform. In the short model its downstream exons have the opposite orientation. Test splice support directly before interpreting gene-level RNA. *Samt3* remains intact in this model. Check its expression and nearby genes separately from *Nr0b1*.
