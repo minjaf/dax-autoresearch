@@ -1,4 +1,6 @@
-# Leading findings
+# Findings at the end of round 3
+
+**Later clarification.** [Reconstructing the original counts](../../experiments/E22) found two *Gk* molecules in the retained deletion barcodes. The zero described below applies only to the processed object.
 
 1. **The embryonic deletion has a clear Gk RNA signature.** The retained matrix had 0/16,786 and 0/9,088 Gk-positive deletion cells versus 129/12,628 and 57/5,591 control cells. Two groups in older pseudobulk exports contain trace mutant signal of unresolved origin. Enzyme activity and the human metabolic mechanism remain unmeasured here. [Direct measurement](../../experiments/E04)
 

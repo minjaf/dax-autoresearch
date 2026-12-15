@@ -1,0 +1,17 @@
+feature	gene	human_WT_distance_bp	human_feature_status	long_feature_status	short_segment	mouse_WT_distance_bp	mouse_short_distance_bp
+106675	NR0B1	318714.0	lost	lost	invE	363592.0	155712.0
+106675	GK	25319.0	lost	lost	invE	51353.0	256988.0
+106675	TASL	50338.0	lost	lost	invE	42182.0	42182.0
+106675	TAB3	261150.0	lost	lost	invE	NA	NA
+106679	NR0B1	126329.0	lost	lost	invE	156494.0	362810.0
+106679	GK	217704.0	lost	lost	invE	258451.0	49890.0
+106679	TASL	142047.0	lost	lost	invE	164916.0	164916.0
+106679	TAB3	453535.0	lost	lost	invE	NA	NA
+106680	NR0B1	105822.0	retained	retained	F	115557.0	115557.0
+106680	GK	238211.0	retained	retained	F	299388.0	297143.0
+106680	TASL	162554.0	retained	retained	F	205853.0	82337.0
+106680	TAB3	474042.0	retained	retained	F	NA	NA
+106682	NR0B1	3994.5	retained	retained	F	4101.0	4101.0
+106682	GK	340038.5	retained	retained	F	410844.0	408599.0
+106682	TASL	264381.5	retained	retained	F	317309.0	193793.0
+106682	TAB3	575869.5	retained	retained	F	NA	NA

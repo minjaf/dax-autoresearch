@@ -1,0 +1,103 @@
+matrix	state	gene	min_n	del_cells	del_umis	del_detected	del_mean_cpm	wt_cells	wt_umis	wt_detected	wt_mean_cpm	del_higher	del_lower
+filter_matrix	all	Gk	5965	28062	3	3	0.0156	19551	308	279	1.7551	0	4
+filter_matrix	all	Nr0b1	5965	28062	297	269	1.3912	19551	296	262	1.6895	2	2
+filter_matrix	all	Sox9	5965	28062	6812	3876	31.6163	19551	3371	2014	19.1442	3	1
+filter_matrix	all	5430427O19Rik	5965	28062				19551	35	29	0.2061		
+filter_matrix	all	Tab3	5965	28062	1158	1001	5.5608	19551	756	679	4.3597	4	0
+filter_matrix	all	Wnt4	5965	28062	4886	2891	22.3998	19551	3809	1986	21.378	2	2
+filter_matrix	retained	Gk	5591	25874	2	2	0.0133	18219	195	186	1.417	0	4
+filter_matrix	retained	Nr0b1	5591	25874	218	199	1.3833	18219	228	209	1.6618	1	3
+filter_matrix	retained	Sox9	5591	25874	4971	3211	31.5166	18219	2512	1699	18.2686	4	0
+filter_matrix	retained	5430427O19Rik	5591	25874				18219	24	20	0.1764		
+filter_matrix	retained	Tab3	5591	25874	756	676	4.9132	18219	537	489	3.9185	3	1
+filter_matrix	retained	Wnt4	5591	25874	3664	2361	22.8145	18219	2876	1648	20.7823	2	2
+filter_matrix	called_not_retained	Gk	374	2188	1	1	0.023	1332	113	93	3.1131	0	4
+filter_matrix	called_not_retained	Nr0b1	374	2188	79	70	1.4186	1332	68	53	1.6937	2	2
+filter_matrix	called_not_retained	Sox9	374	2188	1841	665	31.7341	1332	859	315	21.508	3	1
+filter_matrix	called_not_retained	5430427O19Rik	374	2188				1332	11	9	0.3493		
+filter_matrix	called_not_retained	Tab3	374	2188	402	325	7.4147	1332	219	190	6.3268	4	0
+filter_matrix	called_not_retained	Wnt4	374	2188	1222	530	21.3036	1332	933	338	23.5256	2	2
+filter_matrix	manual_support	Gk	56	313	0	0	0.0	222	5	5	2.2774	0	4
+filter_matrix	manual_support	Nr0b1	56	313	14	14	4.1346	222	23	21	11.5536	0	4
+filter_matrix	manual_support	Sox9	56	313	844	227	311.9828	222	513	157	244.7447	4	0
+filter_matrix	manual_support	5430427O19Rik	56	313				222	0	0	0.0		
+filter_matrix	manual_support	Tab3	56	313	31	28	10.6059	222	11	9	4.0866	4	0
+filter_matrix	manual_support	Wnt4	56	313	26	26	7.3885	222	20	16	7.5702	2	2
+filter_matrix	manual_early	Gk	653	3939	0	0	0.0	2096	10	10	2.1278	0	4
+filter_matrix	manual_early	Nr0b1	653	3939	53	48	7.3731	2096	27	26	7.0603	2	2
+filter_matrix	manual_early	Sox9	653	3939	1469	975	210.0349	2096	732	497	193.1938	2	2
+filter_matrix	manual_early	5430427O19Rik	653	3939				2096	1	1	0.1948		
+filter_matrix	manual_early	Tab3	653	3939	44	42	5.7727	2096	22	22	5.546	3	1
+filter_matrix	manual_early	Wnt4	653	3939	146	128	18.5003	2096	58	51	13.4584	3	1
+filter_matrix	manual_Leydig	Gk	72	392	0	0	0.0	275	3	3	0.8867	0	2
+filter_matrix	manual_Leydig	Nr0b1	72	392	16	14	8.3883	275	20	15	8.1074	2	2
+filter_matrix	manual_Leydig	Sox9	72	392	56	47	26.3404	275	19	18	6.7137	4	0
+filter_matrix	manual_Leydig	5430427O19Rik	72	392				275	0	0	0.0		
+filter_matrix	manual_Leydig	Tab3	72	392	4	4	1.8455	275	4	4	2.2804	1	3
+filter_matrix	manual_Leydig	Wnt4	72	392	60	52	25.6704	275	63	44	36.1905	1	3
+filter_matrix	manual_progenitor	Gk	148	372	0	0	0.0	373	8	8	3.3739	0	4
+filter_matrix	manual_progenitor	Nr0b1	148	372	2	2	0.7915	373	2	2	0.8435	1	3
+filter_matrix	manual_progenitor	Sox9	148	372	31	24	12.243	373	21	20	8.7973	3	1
+filter_matrix	manual_progenitor	5430427O19Rik	148	372				373	18	14	7.5914		
+filter_matrix	manual_progenitor	Tab3	148	372	9	9	3.5362	373	8	8	3.3739	3	1
+filter_matrix	manual_progenitor	Wnt4	148	372	12	12	4.6978	373	13	11	5.4497	2	2
+filter_matrix	support_gate	Gk	145	490	0	0	0.0	309	2	2	1.1862	0	2
+filter_matrix	support_gate	Nr0b1	145	490	11	9	5.8973	309	8	8	5.268	2	2
+filter_matrix	support_gate	Sox9	145	490	389	197	215.8567	309	232	117	148.5873	4	0
+filter_matrix	support_gate	5430427O19Rik	145	490				309	1	1	0.5931		
+filter_matrix	support_gate	Tab3	145	490	6	5	2.477	309	5	5	3.3143	1	3
+filter_matrix	support_gate	Wnt4	145	490	28	23	13.5935	309	12	12	7.7276	3	1
+filter_matrix	support_Amh_pos	Gk	126	393	0	0	0.0	253	2	2	1.3504	0	2
+filter_matrix	support_Amh_pos	Nr0b1	126	393	10	8	6.0189	253	8	8	6.4498	2	2
+filter_matrix	support_Amh_pos	Sox9	126	393	342	161	221.459	253	213	106	163.7328	3	1
+filter_matrix	support_Amh_pos	5430427O19Rik	126	393				253	1	1	0.6752		
+filter_matrix	support_Amh_pos	Tab3	126	393	6	5	2.898	253	4	4	3.3997	1	2
+filter_matrix	support_Amh_pos	Wnt4	126	393	19	16	10.7622	253	12	12	9.3253	3	1
+filter_matrix	support_Amh_zero	Gk	18	97	0	0	0.0	56	0	0	0.0	0	0
+filter_matrix	support_Amh_zero	Nr0b1	18	97	1	1	5.1894	56	0	0	0.0	2	0
+filter_matrix	support_Amh_zero	Sox9	18	97	47	36	182.8552	56	19	11	75.0628	4	0
+filter_matrix	support_Amh_zero	5430427O19Rik	18	97				56	0	0	0.0		
+filter_matrix	support_Amh_zero	Tab3	18	97	0	0	0.0	56	1	1	4.8794	0	2
+filter_matrix	support_Amh_zero	Wnt4	18	97	9	7	30.2689	56	0	0	0.0	4	0
+filter_matrix	interstitial_gate	Gk	334	1895	0	0	0.0	1092	11	11	2.2553	0	4
+filter_matrix	interstitial_gate	Nr0b1	334	1895	14	12	1.6279	1092	7	7	1.3805	2	2
+filter_matrix	interstitial_gate	Sox9	334	1895	331	235	35.884	1092	136	108	27.9388	4	0
+filter_matrix	interstitial_gate	5430427O19Rik	334	1895				1092	0	0	0.0		
+filter_matrix	interstitial_gate	Tab3	334	1895	61	56	7.0006	1092	30	27	5.558	3	1
+filter_matrix	interstitial_gate	Wnt4	334	1895	637	335	68.2896	1092	413	237	82.6524	1	3
+filter_matrix	steroid_gate	Gk	2552	12234	2	2	0.0177	8879	181	166	1.6771	0	4
+filter_matrix	steroid_gate	Nr0b1	2552	12234	131	120	1.1263	8879	167	145	1.5675	1	3
+filter_matrix	steroid_gate	Sox9	2552	12234	2241	1562	19.129	8879	1079	812	9.9953	4	0
+filter_matrix	steroid_gate	5430427O19Rik	2552	12234				8879	25	20	0.2436		
+filter_matrix	steroid_gate	Tab3	2552	12234	608	527	5.3239	8879	421	385	3.9468	4	0
+filter_matrix	steroid_gate	Wnt4	2552	12234	2691	1573	22.9344	8879	2433	1196	22.0503	2	2
+raw_matrix	all	Gk	2264825	4594463	4	4	0.0145	4556797	529	494	1.9863	0	4
+raw_matrix	all	Nr0b1	2264825	4594463	448	417	1.478	4556797	478	440	1.815	1	3
+raw_matrix	all	Sox9	2264825	4594463	10041	6958	32.8447	4556797	5543	4080	21.025	4	0
+raw_matrix	all	5430427O19Rik	2264825	4594463				4556797	47	41	0.1818		
+raw_matrix	all	Tab3	2264825	4594463	1754	1578	5.8867	4556797	1261	1174	4.7914	3	1
+raw_matrix	all	Wnt4	2264825	4594463	7112	4970	23.0126	4556797	5645	3697	21.0162	2	2
+raw_matrix	called	Gk	5965	28062	3	3	0.0156	19551	308	279	1.7551	0	4
+raw_matrix	called	Nr0b1	5965	28062	297	269	1.3912	19551	296	262	1.6895	2	2
+raw_matrix	called	Sox9	5965	28062	6812	3876	31.6163	19551	3371	2014	19.1442	3	1
+raw_matrix	called	5430427O19Rik	5965	28062				19551	35	29	0.2061		
+raw_matrix	called	Tab3	5965	28062	1158	1001	5.5608	19551	756	679	4.3597	4	0
+raw_matrix	called	Wnt4	5965	28062	4886	2891	22.3998	19551	3809	1986	21.378	2	2
+raw_matrix	retained	Gk	5591	25874	2	2	0.0133	18219	195	186	1.417	0	4
+raw_matrix	retained	Nr0b1	5591	25874	218	199	1.3833	18219	228	209	1.6618	1	3
+raw_matrix	retained	Sox9	5591	25874	4971	3211	31.5166	18219	2512	1699	18.2686	4	0
+raw_matrix	retained	5430427O19Rik	5591	25874				18219	24	20	0.1764		
+raw_matrix	retained	Tab3	5591	25874	756	676	4.9132	18219	537	489	3.9185	3	1
+raw_matrix	retained	Wnt4	5591	25874	3664	2361	22.8145	18219	2876	1648	20.7823	2	2
+raw_matrix	uncalled	Gk	2258860	4566401	1	1	0.0118	4537246	221	215	2.4366	0	4
+raw_matrix	uncalled	Nr0b1	2258860	4566401	151	148	1.6588	4537246	182	178	2.0756	0	4
+raw_matrix	uncalled	Sox9	2258860	4566401	3229	3082	35.3142	4537246	2172	2066	24.9422	4	0
+raw_matrix	uncalled	5430427O19Rik	2258860	4566401				4537246	12	12	0.1333		
+raw_matrix	uncalled	Tab3	2258860	4566401	596	577	6.5837	4537246	505	495	5.6322	3	1
+raw_matrix	uncalled	Wnt4	2258860	4566401	2226	2079	24.2028	4537246	1836	1711	20.545	3	1
+raw_matrix	uncalled_low	Gk	1544065	3240507	0	0	0.0	3419767	27	27	1.4883	0	4
+raw_matrix	uncalled_low	Nr0b1	1544065	3240507	24	24	1.3027	3419767	29	28	1.5995	0	4
+raw_matrix	uncalled_low	Sox9	1544065	3240507	443	441	24.119	3419767	265	263	14.6069	4	0
+raw_matrix	uncalled_low	5430427O19Rik	1544065	3240507				3419767	2	2	0.1104		
+raw_matrix	uncalled_low	Tab3	1544065	3240507	75	75	4.0769	3419767	59	58	3.2499	3	1
+raw_matrix	uncalled_low	Wnt4	1544065	3240507	306	305	16.6612	3419767	301	298	16.5647	2	2
