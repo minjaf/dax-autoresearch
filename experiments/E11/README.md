@@ -1,5 +1,7 @@
 # E11 · Adult Dax-short sperm and circulating steroids
 
+> [Round 6](../E24/endocrine) revisits the hormone associations with complete sequencing depth in the same cohort.
+
 **Even among motile sperm, the fraction moving progressively appears lower.** This result holds across every way of pairing the points in the two available motility panels. An endocrine cause remains unproven. These are adult males carrying the complex inversion allele. They do not establish a mechanism for fetal gonadal development in the deletion line.
 
 ## Motility

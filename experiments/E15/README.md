@@ -1,5 +1,7 @@
 # E15 · Does the caput look deprived of testicular signals?
 
+> [Full-depth check](../E21) confirms a near-zero shared luminal response. [Regional reference mixtures](../E26) test the anatomical alternative.
+
 **The large *Gk* decline is real at this depth, but the rest of the luminal response does not follow it.** In the public perturbation series, the glycerol kinase gene (old symbol [Gyk](https://www.ncbi.nlm.nih.gov/gene/14933)) falls in all three perturbations. It would be easy to overinterpret this one match. The other genes provide a stringent test.
 
 ## Cross-study challenge

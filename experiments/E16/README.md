@@ -1,5 +1,7 @@
 # E16 · Does the reciprocal *Nr0b1* and *Gk* signal survive direct read checks?
 
+> [Full-depth fragment counts and coding checks](../E21) now cover all 23 libraries. [E24](../E24) separately tests for precursor RNA.
+
 **Yes, at the 2-million-pair checkpoint.** Eight adult Dax-short mice provided paired testis and epididymis samples. The first 2 million paired fragments from each of the 23 adult libraries extend [E09](../E09/README.md). All reanalyses here concern the same cohort.
 
 ## Direct sequence evidence

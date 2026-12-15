@@ -1,5 +1,7 @@
 # E09 · Adult Dax-short RNA across three tissues
 
+> [Complete 23-library analysis](../E21) supersedes the early sequencing estimates below.
+
 **Preliminary, round 4.** In eight adult males, the inversion coincided with opposite changes in *Nr0b1* and *Gk* between the testis and proximal epididymis. The pattern raises a hypothesis of tissue-dependent local regulation. It cannot identify a specific enhancer or resolve cell composition. This complex mouse inversion allele is distinct from the embryonic deletion and the human rearrangement.
 
 | Tissue and gene | Control mean TPM | Inversion mean TPM | Change in mean log₂(TPM + 1) | Supporting comparisons |

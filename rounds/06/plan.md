@@ -11,4 +11,4 @@ The [genomicist](../05/reviews/genomics.md) asks whether an accessible interval 
 | E25 | Replicate fetal adrenal expression in a separate human series. Separately estimate how much ordinary histological stage can move the image readout. |
 | E26 | Fit reproductive tract mixtures with the locus held out. Validate on unused markers and synthetic mixtures. Stress-test rare epithelial contributions, and check adult caput androgen-receptor occupancy. |
 
-After the sixth review, close the program with a ranked mechanism and biological validation plan. No seventh round.
+[Results and three final reviews](results.md) · [Ranked findings](../../FINDINGS.md) · [Biological validation plan](../../VALIDATION.md)

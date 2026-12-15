@@ -1,5 +1,7 @@
 # E20 · Adrenal sterol supply, steroid conversion and the glycerol alternative
 
+> **Updated at full depth.** [The complete analysis](../E24/endocrine) finds 14 of 16 adrenal sterol genes increased. In testis, *Hsd3b1* and *Sult1e1* now fall more than either Leydig marker. The earlier conclusions below reflect limited read depth.
+
 **Dax-short strongly elevates the adrenal sterol synthesis RNA program.** The same males have smaller changes in the opposite direction in testis and caput. The endocrine consequences remain uncertain. Tissue composition, steroid turnover and increased demand can all separate supply-gene expression from circulating progesterone.
 
 ## Is the shift specific?

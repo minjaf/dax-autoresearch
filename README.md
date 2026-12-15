@@ -2,7 +2,7 @@
 
 [Leading findings](FINDINGS.md) · [Validation plan](VALIDATION.md) · [Project evidence](data/evidence.md) · [Extended inventory](rounds/04/inventory.md) · [Protocol](orchestration/protocol.md)
 
-**Round 6 is underway.** The embryo recount and human chromatin analyses are complete. As of 16:41 UTC on 15 December, 30 of 46 read files passed checksums and 15 of 23 adult libraries were quantified at full depth. The [full-depth analysis](experiments/E21/METHODS.md) requires the complete matched cohort. [Initial test of local transcription](experiments/E24)
+**Six rounds complete · 15 December 2026.** [Read the final report and all three reviews](rounds/06/results.md). All 46 adult RNA files passed checksums. Across 23 libraries from eight males, *Nr0b1* increased and *Gk* decreased in the epididymal head. Both directions reversed in testis. The next question is which cells produce the RNA.
 
 | Round | Research question and record |
 | --- | --- |
@@ -11,6 +11,6 @@
 | 3 | Independent marker checks and maturation matching showed why the inferred Sertoli effect depends on cell labels and globin. [Synthesis](rounds/03/synthesis.md) · [Reviews](rounds/03/reviews) |
 | 4 | Structure, RNA, qPCR, steroids, motility and testis images. [Proposals](rounds/04/plan.md) · [Results and reviews](rounds/04/results.md) |
 | 5 | Tested tissue mixing, RNA specificity, developmental timing and adrenal sterol synthesis. [Results and three reviews](rounds/05/results.md) |
-| 6 | Which cells express the RNA, which elements survive and which physiological tests can distinguish causes? [Final experiments](rounds/06/plan.md) · [Embryo recount](experiments/E22) · [Human co-accessibility](experiments/E23/REPORT.md) · [Adrenal and image controls](experiments/E25) · [Tissue mixtures](experiments/E26) |
+| 6 | [Full-depth RNA](experiments/E21), [precursor reads](experiments/E24), [embryo recount](experiments/E22), [human chromatin](experiments/E23/REPORT.md), [adrenal and image controls](experiments/E25) and [tissue mixtures](experiments/E26). [Decisions](rounds/06/plan.md) · [Results](rounds/06/results.md) |
 
-The embryonic long deletion and adult complex inversion are separate mouse models. Each animal is a biological replicate.
+The human rearrangement, embryonic mouse deletion and adult mouse inversion are distinct alleles. Each mouse counts once across paired tissues.

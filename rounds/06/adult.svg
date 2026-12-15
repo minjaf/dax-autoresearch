@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 510" width="960" height="510" role="img">
+<title>Adult mouse transcription at two neighboring genes</title>
+<desc>Changes for Nr0b1 and Gk are opposite in testis and proximal epididymis. Lines show sensitivity to omitting one mouse.</desc>
+<rect width="960" height="510" fill="#fcfbf8"/>
+<g font-family="DejaVu Sans,Arial,sans-serif" fill="#172f40">
+<text x="30" y="39" font-size="27" font-weight="700" fill="#172f40" text-anchor="start">Two neighboring genes change in opposite directions</text>
+<text x="30" y="68" font-size="16" font-weight="400" fill="#172f40" text-anchor="start">Adult Dax-short mice   /   Carrier minus control in mean log₂(unique fragments per million + 1)</text>
+<text x="30" y="115" font-size="14" font-weight="700" fill="#172f40" text-anchor="start">Tissue</text>
+<text x="210" y="115" font-size="14" font-weight="700" fill="#172f40" text-anchor="start">Gene</text>
+<text x="921" y="115" font-size="14" font-weight="700" fill="#172f40" text-anchor="end">Change</text>
+<text x="327" y="115" font-size="14" font-weight="400" fill="#172f40" text-anchor="middle">-3</text>
+<line x1="327" x2="327" y1="125" y2="411" stroke="#d6dedd" stroke-width="1" stroke-linecap="round"/>
+<text x="383" y="115" font-size="14" font-weight="400" fill="#172f40" text-anchor="middle">-2</text>
+<line x1="383" x2="383" y1="125" y2="411" stroke="#d6dedd" stroke-width="1" stroke-linecap="round"/>
+<text x="439" y="115" font-size="14" font-weight="400" fill="#172f40" text-anchor="middle">-1</text>
+<line x1="439" x2="439" y1="125" y2="411" stroke="#d6dedd" stroke-width="1" stroke-linecap="round"/>
+<text x="495" y="115" font-size="14" font-weight="400" fill="#172f40" text-anchor="middle">0</text>
+<line x1="495" x2="495" y1="125" y2="411" stroke="#52697a" stroke-width="2" stroke-linecap="round"/>
+<text x="551" y="115" font-size="14" font-weight="400" fill="#172f40" text-anchor="middle">+1</text>
+<line x1="551" x2="551" y1="125" y2="411" stroke="#d6dedd" stroke-width="1" stroke-linecap="round"/>
+<text x="607" y="115" font-size="14" font-weight="400" fill="#172f40" text-anchor="middle">+2</text>
+<line x1="607" x2="607" y1="125" y2="411" stroke="#d6dedd" stroke-width="1" stroke-linecap="round"/>
+<text x="663" y="115" font-size="14" font-weight="400" fill="#172f40" text-anchor="middle">+3</text>
+<line x1="663" x2="663" y1="125" y2="411" stroke="#d6dedd" stroke-width="1" stroke-linecap="round"/>
+<text x="719" y="115" font-size="14" font-weight="400" fill="#172f40" text-anchor="middle">+4</text>
+<line x1="719" x2="719" y1="125" y2="411" stroke="#d6dedd" stroke-width="1" stroke-linecap="round"/>
+<text x="775" y="115" font-size="14" font-weight="400" fill="#172f40" text-anchor="middle">+5</text>
+<line x1="775" x2="775" y1="125" y2="411" stroke="#d6dedd" stroke-width="1" stroke-linecap="round"/>
+<text x="30" y="165" font-size="15" font-weight="700" fill="#172f40" text-anchor="start">Epididymal head</text>
+<text x="30" y="188" font-size="14" font-weight="400" fill="#52697a" text-anchor="start">4 + 4 mice</text>
+<text x="210" y="157" font-size="16" font-weight="700" fill="#036b74" text-anchor="start">Nr0b1</text>
+<line x1="733.8600930024033" x2="737.089199644503" y1="151" y2="151" stroke="#036b74" stroke-width="3" stroke-linecap="round"/>
+<line x1="733.8600930024033" x2="733.8600930024033" y1="145" y2="157" stroke="#036b74" stroke-width="2" stroke-linecap="round"/>
+<line x1="737.089199644503" x2="737.089199644503" y1="145" y2="157" stroke="#036b74" stroke-width="2" stroke-linecap="round"/>
+<circle cx="735.5593405475781" cy="151" r="6.5" fill="#036b74" stroke="#fcfbf8" stroke-width="1.5"/>
+<text x="921" y="157" font-size="16" font-weight="700" fill="#036b74" text-anchor="end">+4.30</text>
+<text x="210" y="197" font-size="16" font-weight="700" fill="#a04321" text-anchor="start">Gk</text>
+<line x1="390.75886653492194" x2="394.8865139293322" y1="191" y2="191" stroke="#a04321" stroke-width="3" stroke-linecap="round"/>
+<line x1="390.75886653492194" x2="390.75886653492194" y1="185" y2="197" stroke="#a04321" stroke-width="2" stroke-linecap="round"/>
+<line x1="394.8865139293322" x2="394.8865139293322" y1="185" y2="197" stroke="#a04321" stroke-width="2" stroke-linecap="round"/>
+<circle cx="392.9362821889301" cy="191" r="6.5" fill="#a04321" stroke="#fcfbf8" stroke-width="1.5"/>
+<text x="921" y="197" font-size="16" font-weight="700" fill="#a04321" text-anchor="end">-1.82</text>
+<text x="30" y="261" font-size="15" font-weight="700" fill="#172f40" text-anchor="start">Testis</text>
+<text x="30" y="284" font-size="14" font-weight="400" fill="#52697a" text-anchor="start">4 + 4 mice</text>
+<line x1="30" x2="928" y1="221" y2="221" stroke="#cbd4d4" stroke-width="1" stroke-linecap="round"/>
+<text x="210" y="253" font-size="16" font-weight="700" fill="#036b74" text-anchor="start">Nr0b1</text>
+<line x1="459.8332809839616" x2="466.64967638314414" y1="247" y2="247" stroke="#036b74" stroke-width="3" stroke-linecap="round"/>
+<line x1="459.8332809839616" x2="459.8332809839616" y1="241" y2="253" stroke="#036b74" stroke-width="2" stroke-linecap="round"/>
+<line x1="466.64967638314414" x2="466.64967638314414" y1="241" y2="253" stroke="#036b74" stroke-width="2" stroke-linecap="round"/>
+<circle cx="463.7479868551813" cy="247" r="6.5" fill="#036b74" stroke="#fcfbf8" stroke-width="1.5"/>
+<text x="921" y="253" font-size="16" font-weight="700" fill="#036b74" text-anchor="end">-0.56</text>
+<text x="210" y="293" font-size="16" font-weight="700" fill="#a04321" text-anchor="start">Gk</text>
+<line x1="591.8074544856948" x2="603.8201172698739" y1="287" y2="287" stroke="#a04321" stroke-width="3" stroke-linecap="round"/>
+<line x1="591.8074544856948" x2="591.8074544856948" y1="281" y2="293" stroke="#a04321" stroke-width="2" stroke-linecap="round"/>
+<line x1="603.8201172698739" x2="603.8201172698739" y1="281" y2="293" stroke="#a04321" stroke-width="2" stroke-linecap="round"/>
+<circle cx="598.1356847653269" cy="287" r="6.5" fill="#a04321" stroke="#fcfbf8" stroke-width="1.5"/>
+<text x="921" y="293" font-size="16" font-weight="700" fill="#a04321" text-anchor="end">+1.84</text>
+<text x="30" y="357" font-size="15" font-weight="700" fill="#172f40" text-anchor="start">Adrenal</text>
+<text x="30" y="380" font-size="14" font-weight="400" fill="#52697a" text-anchor="start">3 + 4 mice</text>
+<line x1="30" x2="928" y1="317" y2="317" stroke="#cbd4d4" stroke-width="1" stroke-linecap="round"/>
+<text x="210" y="349" font-size="16" font-weight="700" fill="#036b74" text-anchor="start">Nr0b1</text>
+<line x1="444.83885963858216" x2="464.8741650286141" y1="343" y2="343" stroke="#036b74" stroke-width="3" stroke-linecap="round"/>
+<line x1="444.83885963858216" x2="444.83885963858216" y1="337" y2="349" stroke="#036b74" stroke-width="2" stroke-linecap="round"/>
+<line x1="464.8741650286141" x2="464.8741650286141" y1="337" y2="349" stroke="#036b74" stroke-width="2" stroke-linecap="round"/>
+<circle cx="457.710595840562" cy="343" r="6.5" fill="#036b74" stroke="#fcfbf8" stroke-width="1.5"/>
+<text x="921" y="349" font-size="16" font-weight="700" fill="#036b74" text-anchor="end">-0.67</text>
+<text x="210" y="389" font-size="16" font-weight="700" fill="#a04321" text-anchor="start">Gk</text>
+<line x1="541.9973875716001" x2="555.5531793245814" y1="383" y2="383" stroke="#a04321" stroke-width="3" stroke-linecap="round"/>
+<line x1="541.9973875716001" x2="541.9973875716001" y1="377" y2="389" stroke="#a04321" stroke-width="2" stroke-linecap="round"/>
+<line x1="555.5531793245814" x2="555.5531793245814" y1="377" y2="389" stroke="#a04321" stroke-width="2" stroke-linecap="round"/>
+<circle cx="549.8170146517151" cy="383" r="6.5" fill="#a04321" stroke="#fcfbf8" stroke-width="1.5"/>
+<text x="921" y="389" font-size="16" font-weight="700" fill="#a04321" text-anchor="end">+0.98</text>
+<text x="30" y="451" font-size="15" font-weight="600" fill="#172f40" text-anchor="start">Dots show the complete cohort. Lines span estimates after omitting each mouse in turn.</text>
+<text x="30" y="479" font-size="14" font-weight="400" fill="#52697a" text-anchor="start">These ranges measure sensitivity to individual mice. The adrenal comparison includes one degraded control.</text>
+</g></svg>
