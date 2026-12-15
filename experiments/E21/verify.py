@@ -10,6 +10,9 @@ import numpy as np
 import pandas as pd
 
 from quantify import SAMPLES
+import os
+degraded = os.environ["DEGRADED_ADRENAL"]
+assert degraded in SAMPLES and degraded.startswith("c") and degraded.endswith("_ad")
 from locality import paired
 
 targets = ["Gk", "Nr0b1", "Gk2", "Gykl1", "Gk5"]
@@ -72,7 +75,7 @@ for label,subset in [("first_2M",p_frag),("after_2M",f_frag.loc[[2]]),("complete
         interactions.append(paired(x).assign(depth=label,evidence=key))
         for tissue in ("ep","t","ad","ad_excluding_degraded"):
             cols=[s for s in SAMPLES if s.endswith("_"+tissue.split("_")[0])
-                  and (tissue!="ad_excluding_degraded" or s!="c5_ad")]
+                  and (tissue!="ad_excluding_degraded" or s!=degraded)]
             inv=np.array([s.startswith("d") for s in cols])
             cpm=x[cols].to_numpy()
             y=np.log2(cpm+1)

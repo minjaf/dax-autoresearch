@@ -6,6 +6,9 @@ from pathlib import Path
 import subprocess
 import pandas as pd
 from quantify import SAMPLES
+import os
+degraded = os.environ["DEGRADED_ADRENAL"]
+assert degraded in SAMPLES and degraded.startswith("c") and degraded.endswith("_ad")
 
 
 def run(root,sample):
@@ -31,7 +34,7 @@ def report(root):
     output=[]
     for tissue in ["ep","t","ad","ad_excluding_degraded"]:
         sel=counts[counts["sample"].str.endswith("_"+tissue.split("_")[0])]
-        if tissue=="ad_excluding_degraded":sel=sel[sel["sample"]!="c5_ad"]
+        if tissue=="ad_excluding_degraded":sel=sel[sel["sample"]!=degraded]
         for gene,g in sel.groupby("gene"):
             inv=g["sample"].str.startswith("d")
             for metric in ["any","both","junction"]:

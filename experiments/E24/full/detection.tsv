@@ -1,0 +1,5 @@
+reference	endpoint	ref_count	ref_depth	target_observed	target_depth	expected	prob_detect	prob_single_gene_min	prob_single_gene_median	prob_single_gene_max
+testis_target	P	40	2358	29	1809	31.0574	1	1	1	1
+testis_target	Q	6	2358	4	1809	4.98453	0.975382	0.975382	0.975382	0.975382
+testis_target	uniq_boundary	3	2358	2	1809	2.68398	0.863802	0.863802	0.863802	0.863802
+testis_target	J	279	2358	211	1809	214.335	1	1	1	1

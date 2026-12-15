@@ -1,0 +1,11 @@
+read_set	evidence	gene	paired_delta_log2_CPM_plus_1	omit_one_min	omit_one_max
+first_2M_per_library	either_mate	Nr0b1	5.4065	5.2476	5.5598
+first_2M_per_library	either_mate	Gk	-3.5911	-3.7562	-3.2448
+remaining	either_mate	Nr0b1	4.8084	4.7704	4.8976
+remaining	either_mate	Gk	-3.6800	-3.8215	-3.5517
+complete	either_mate	Nr0b1	4.8538	4.8116	4.9510
+complete	either_mate	Gk	-3.6643	-3.8047	-3.5494
+complete	both_mates	Nr0b1	4.8361	4.7985	4.9298
+complete	both_mates	Gk	-3.6750	-3.8120	-3.5672
+complete	junction	Nr0b1	2.1131	2.0553	2.1975
+complete	junction	Gk	-3.2139	-3.3688	-3.0945
